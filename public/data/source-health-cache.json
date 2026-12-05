@@ -1,5 +1,5 @@
 {
-  "last_state_change_at": "2026-12-04T05:14:02Z",
+  "last_state_change_at": "2026-12-05T13:22:36Z",
   "pending_warnings": {
     "change:aa-api-reference": {
       "label": "Artificial Analysis API Reference",
@@ -51,7 +51,7 @@
     },
     "change:aa-public-gpt-6-luna-high-comparison": {
       "label": "Artificial Analysis public comparison: GPT-6 Luna (High)",
-      "message": "官方頁面內容已變更（cf20b66f30e6 → d42053d55f0f）；方案資料未自動覆寫，待來源核對。",
+      "message": "官方頁面內容已變更（cf20b66f30e6 → 7bd886b095b3）；方案資料未自動覆寫，待來源核對。",
       "source_id": "aa-public-gpt-6-luna-high-comparison",
       "url": "https://artificialanalysis.ai/models/comparisons/gemini-4-argon-vs-gpt-6-luna-high"
     },
@@ -63,7 +63,7 @@
     },
     "change:anthropic-cowork": {
       "label": "Claude Cowork transition and rollout",
-      "message": "官方頁面內容已變更（81d99d90b6a9 → 0afa94e706ca）；方案資料未自動覆寫，待來源核對。",
+      "message": "官方頁面內容已變更（81d99d90b6a9 → 5c591621bc4e）；方案資料未自動覆寫，待來源核對。",
       "source_id": "anthropic-cowork",
       "url": "https://claude.com/blog/cowork-is-now-claude"
     },
@@ -75,19 +75,19 @@
     },
     "change:anthropic-pro-cost": {
       "label": "Claude Pro billing",
-      "message": "官方頁面內容已變更（eaa9179b8a32 → 1e4cbef2ac12）；方案資料未自動覆寫，待來源核對。",
+      "message": "官方頁面內容已變更（eaa9179b8a32 → d50b97038fa5）；方案資料未自動覆寫，待來源核對。",
       "source_id": "anthropic-pro-cost",
       "url": "https://claude.com/pricing"
     },
     "change:anthropic-research": {
       "label": "Use Research on Claude",
-      "message": "官方頁面內容已變更（baf36722033d → 200b4cf0fa0b）；方案資料未自動覆寫，待來源核對。",
+      "message": "官方頁面內容已變更（baf36722033d → 46a44569419e）；方案資料未自動覆寫，待來源核對。",
       "source_id": "anthropic-research",
       "url": "https://support.claude.com/en/articles/11088861-use-research-on-claude"
     },
     "change:antigravity-models": {
       "label": "Google Antigravity model access",
-      "message": "官方頁面內容已變更（cb648665b7cd → 5dcf01885da1）；方案資料未自動覆寫，待來源核對。",
+      "message": "官方頁面內容已變更（cb648665b7cd → 389afd188287）；方案資料未自動覆寫，待來源核對。",
       "source_id": "antigravity-models",
       "url": "https://antigravity.google/docs/models/"
     },
@@ -105,19 +105,19 @@
     },
     "change:gemini-cli-deprecation-individuals": {
       "label": "Individual users deprecation details",
-      "message": "官方頁面內容已變更（c86729fa45d6 → 6688f25fc40b）；方案資料未自動覆寫，待來源核對。",
+      "message": "官方頁面內容已變更（c86729fa45d6 → 6db071db1702）；方案資料未自動覆寫，待來源核對。",
       "source_id": "gemini-cli-deprecation-individuals",
       "url": "https://developers.google.com/gemini-code-assist/docs/deprecations/code-assist-individuals"
     },
     "change:google-ai-plan-benefits": {
       "label": "Google AI Plus / Pro / Ultra benefits",
-      "message": "官方頁面內容已變更（15607bbc9297 → adea0cb3bc5f）；方案資料未自動覆寫，待來源核對。",
+      "message": "官方頁面內容已變更（15607bbc9297 → 955666da03a1）；方案資料未自動覆寫，待來源核對。",
       "source_id": "google-ai-plan-benefits",
       "url": "https://one.google.com/about/google-ai-plans/"
     },
     "change:google-ai-plus-current": {
       "label": "Google AI subscriptions (current US pricing and model access)",
-      "message": "官方頁面內容已變更（7533f96d483f → 29d795dd1ce0）；方案資料未自動覆寫，待來源核對。",
+      "message": "官方頁面內容已變更（7533f96d483f → c6892cb0b67c）；方案資料未自動覆寫，待來源核對。",
       "source_id": "google-ai-plus-current",
       "url": "https://gemini.google/subscriptions/?currencyCode=USD"
     },
@@ -147,7 +147,7 @@
     },
     "change:google-plans": {
       "label": "Google AI plans",
-      "message": "官方頁面內容已變更（15607bbc9297 → adea0cb3bc5f）；方案資料未自動覆寫，待來源核對。",
+      "message": "官方頁面內容已變更（15607bbc9297 → 955666da03a1）；方案資料未自動覆寫，待來源核對。",
       "source_id": "google-plans",
       "url": "https://one.google.com/about/google-ai-plans/"
     },
@@ -171,79 +171,79 @@
     },
     "change:openai-agent-mode": {
       "label": "ChatGPT agent mode availability and limits",
-      "message": "官方頁面內容已變更（4849d29ba376 → 233d9336c365）；方案資料未自動覆寫，待來源核對。",
+      "message": "官方頁面內容已變更（4849d29ba376 → f7a5861cf83f）；方案資料未自動覆寫，待來源核對。",
       "source_id": "openai-agent-mode",
       "url": "https://help.openai.com/en/articles/11752874-chatgpt-agent"
     },
     "change:openai-codex": {
       "label": "Using Codex with a ChatGPT plan",
-      "message": "官方頁面內容已變更（b7b415a90cd3 → bcf738d20e95）；方案資料未自動覆寫，待來源核對。",
+      "message": "官方頁面內容已變更（b7b415a90cd3 → ec3fa15e126d）；方案資料未自動覆寫，待來源核對。",
       "source_id": "openai-codex",
       "url": "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan"
     },
     "change:openai-codex-usage": {
       "label": "Codex usage with GPT-6 Astra and GPT-6 models",
-      "message": "官方頁面內容已變更（532292c65879 → 614059d7640b）；方案資料未自動覆寫，待來源核對。",
+      "message": "官方頁面內容已變更（532292c65879 → b68df04c10ba）；方案資料未自動覆寫，待來源核對。",
       "source_id": "openai-codex-usage",
       "url": "https://help.openai.com/en/articles/20001516-managing-usage-with-gpt-6-astra-in-work-and-codex"
     },
     "change:openai-current-pricing": {
       "label": "ChatGPT current plan comparison",
-      "message": "官方頁面內容已變更（8d7f1ab0ad3f → d3130bad57cd）；方案資料未自動覆寫，待來源核對。",
+      "message": "官方頁面內容已變更（8d7f1ab0ad3f → d41dea4bf716）；方案資料未自動覆寫，待來源核對。",
       "source_id": "openai-current-pricing",
       "url": "https://chatgpt.com/pricing/?locale=en-US"
     },
     "change:openai-deep-research": {
       "label": "Deep research in ChatGPT",
-      "message": "官方頁面內容已變更（c022726fa30c → 216e4bed8678）；方案資料未自動覆寫，待來源核對。",
+      "message": "官方頁面內容已變更（c022726fa30c → b13cbbe02b6b）；方案資料未自動覆寫，待來源核對。",
       "source_id": "openai-deep-research",
       "url": "https://help.openai.com/en/articles/10500283-deep-research-in-chatgpt"
     },
     "change:openai-flexible-usage": {
       "label": "Flexible usage credits for ChatGPT personal plans",
-      "message": "官方頁面內容已變更（9c7c7f1f4ebf → 98c1866b10cc）；方案資料未自動覆寫，待來源核對。",
+      "message": "官方頁面內容已變更（9c7c7f1f4ebf → 261102986b78）；方案資料未自動覆寫，待來源核對。",
       "source_id": "openai-flexible-usage",
       "url": "https://help.openai.com/en/articles/12642688"
     },
     "change:openai-go": {
       "label": "ChatGPT Go plan",
-      "message": "官方頁面內容已變更（06f0e87ce00b → 1c0e2d9ea651）；方案資料未自動覆寫，待來源核對。",
+      "message": "官方頁面內容已變更（06f0e87ce00b → a3b3e6021603）；方案資料未自動覆寫，待來源核對。",
       "source_id": "openai-go",
       "url": "https://help.openai.com/en/articles/11989085-what-is-chatgpt-go"
     },
     "change:openai-models": {
       "label": "Models in ChatGPT",
-      "message": "官方頁面內容已變更（4811345c4ed0 → f202ba00edb9）；方案資料未自動覆寫，待來源核對。",
+      "message": "官方頁面內容已變更（4811345c4ed0 → a13147b3c368）；方案資料未自動覆寫，待來源核對。",
       "source_id": "openai-models",
       "url": "https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt"
     },
     "change:openai-plus": {
       "label": "ChatGPT Plus plan",
-      "message": "官方頁面內容已變更（2086043629c3 → bbb3f85e3cd0）；方案資料未自動覆寫，待來源核對。",
+      "message": "官方頁面內容已變更（2086043629c3 → cbe15fb1fcf0）；方案資料未自動覆寫，待來源核對。",
       "source_id": "openai-plus",
       "url": "https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus"
     },
     "change:openai-work": {
       "label": "ChatGPT Work and Codex",
-      "message": "官方頁面內容已變更（6f625219cccc → 233d9336c365）；方案資料未自動覆寫，待來源核對。",
+      "message": "官方頁面內容已變更（6f625219cccc → f7a5861cf83f）；方案資料未自動覆寫，待來源核對。",
       "source_id": "openai-work",
       "url": "https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex"
     },
     "change:openai-work-rollout": {
       "label": "ChatGPT Work rollout on paid plans",
-      "message": "官方頁面內容已變更（29fb34879c6b → 1f4c27f5a546）；方案資料未自動覆寫，待來源核對。",
+      "message": "官方頁面內容已變更（29fb34879c6b → 51ed56413606）；方案資料未自動覆寫，待來源核對。",
       "source_id": "openai-work-rollout",
       "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
     },
     "change:xai-build": {
       "label": "Grok Build CLI announcement",
-      "message": "官方頁面內容已變更（53e5487afab6 → c89534a14acd）；方案資料未自動覆寫，待來源核對。",
+      "message": "官方頁面內容已變更（53e5487afab6 → 6553d9aee0e4）；方案資料未自動覆寫，待來源核對。",
       "source_id": "xai-build",
       "url": "https://x.ai/news/grok-build-cli"
     },
     "change:xai-build-all": {
       "label": "Grok Build web and mobile availability",
-      "message": "官方頁面內容已變更（c4f3e76bb9b1 → 401830d8422e）；方案資料未自動覆寫，待來源核對。",
+      "message": "官方頁面內容已變更（c4f3e76bb9b1 → b33693b7ec7c）；方案資料未自動覆寫，待來源核對。",
       "source_id": "xai-build-all",
       "url": "https://x.ai/news/grok-build-for-everyone"
     },
@@ -434,16 +434,16 @@
       "baseline_at": "2026-10-17T19:28:08Z",
       "content_type": "text/html; charset=utf-8",
       "error": null,
-      "etag": "\"10lc8eqq9uxgkal\"",
+      "etag": "\"11g4phovy2eght1\"",
       "hash_version": "visible-text-v1",
       "http_status": 200,
       "label": "Artificial Analysis public comparison: GPT-6 Luna (High)",
       "last_modified": null,
-      "last_success_at": "2026-12-04T05:14:00Z",
+      "last_success_at": "2026-12-05T13:22:34Z",
       "reviewed_at": "2026-10-18T15:40:17Z",
       "reviewed_sha256": "cf20b66f30e66b46a92ba09e88664456eaf99859b79d7e9c2404b48754a9057d",
-      "sha256": "d42053d55f0fa62c3f580e1fbfe1f7aad56becd419d5b376b38ded80636ddd29",
-      "state_changed_at": "2026-12-04T05:14:00Z",
+      "sha256": "7bd886b095b35c6ee1e26ae54b10b17c8ce702a0522e0ad676561edaadd025c2",
+      "state_changed_at": "2026-12-05T13:22:34Z",
       "url": "https://artificialanalysis.ai/models/comparisons/gemini-4-argon-vs-gpt-6-luna-high"
     },
     "anthropic-code": {
@@ -473,15 +473,15 @@
       "http_status": 200,
       "label": "Claude Cowork transition and rollout",
       "last_modified": null,
-      "last_success_at": "2026-12-04T05:14:00Z",
+      "last_success_at": "2026-12-05T13:22:35Z",
       "reviewed_at": "2026-10-18T16:51:06Z",
       "reviewed_sha256": "81d99d90b6a9929bd6dab6536d2c7f7e35424a1bb5b38034c6a43712232563f9",
       "reviewed_sha256s": [
         "81d99d90b6a9929bd6dab6536d2c7f7e35424a1bb5b38034c6a43712232563f9",
         "9ea72ba2ab480bdb2d2cb0a1eb9451bb1e4c35bd0d945a568377ba2dea3161dc"
       ],
-      "sha256": "0afa94e706ca098c80deb0fcc0ad01193653abd9f51a975f67ee600266060955",
-      "state_changed_at": "2026-12-04T05:14:00Z",
+      "sha256": "5c591621bc4e9355e455bec24cfe07b56655d8f6e52af9e45e4913659b546c03",
+      "state_changed_at": "2026-12-05T13:22:35Z",
       "url": "https://claude.com/blog/cowork-is-now-claude"
     },
     "anthropic-pricing": {
@@ -514,12 +514,12 @@
       "hash_version": "key-sections-v1",
       "http_status": 200,
       "label": "Claude Pro billing",
-      "last_modified": "Thu, 03 Dec 2026 03:49:31 GMT",
-      "last_success_at": "2026-12-03T03:50:04Z",
+      "last_modified": "Sat, 05 Dec 2026 13:18:51 GMT",
+      "last_success_at": "2026-12-05T13:22:23Z",
       "reviewed_at": "2026-10-18T15:22:34Z",
       "reviewed_sha256": "eaa9179b8a32a2b4b09f02c2484fa43e302f1dc53f0d522247cd58edc5da495f",
-      "sha256": "1e4cbef2ac12a9f559dab6bde147b11d28ed9c91bea50da6e1285fda2c66781a",
-      "state_changed_at": "2026-12-03T03:50:04Z",
+      "sha256": "d50b97038fa53fe8450e0cf2667e2a83b46ef9d0f5732ef2e3c1d7a515260f4a",
+      "state_changed_at": "2026-12-05T13:22:23Z",
       "url": "https://claude.com/pricing"
     },
     "anthropic-research": {
@@ -532,11 +532,11 @@
       "http_status": 200,
       "label": "Use Research on Claude",
       "last_modified": null,
-      "last_success_at": "2026-12-04T05:13:58Z",
+      "last_success_at": "2026-12-05T13:22:32Z",
       "reviewed_at": "2026-10-17T19:28:07Z",
       "reviewed_sha256": "baf36722033dc90eb1b27c2545640e55d8b04e8eb2546f004b5bafb983408705",
-      "sha256": "200b4cf0fa0b1bc7b81ac4cb9b3aa55b595dce6de224420333a0ab5065b9caff",
-      "state_changed_at": "2026-12-04T05:13:58Z",
+      "sha256": "46a44569419e394cfe8a18b0118a054ba4d0f77ec94577e66017ad0dc5e9b0c2",
+      "state_changed_at": "2026-12-05T13:22:32Z",
       "url": "https://support.claude.com/en/articles/11088861-use-research-on-claude"
     },
     "antigravity-models": {
@@ -544,15 +544,15 @@
       "baseline_at": "2026-10-17T20:03:39Z",
       "content_type": "text/html",
       "error": null,
-      "etag": "\"6b0f20f9-330e3\"",
+      "etag": "\"6b13bc9c-3314b\"",
       "hash_version": "visible-text-v1",
       "http_status": 200,
       "label": "Google Antigravity model access",
-      "last_modified": "Tue, 01 Dec 2026 19:33:13 GMT",
-      "last_success_at": "2026-12-01T22:39:41Z",
+      "last_modified": "Sat, 05 Dec 2026 07:26:20 GMT",
+      "last_success_at": "2026-12-05T13:22:35Z",
       "reviewed_sha256": "cb648665b7cdefc6476248424a2513384d4952623102f7d074fe9694545a6cf9",
-      "sha256": "5dcf01885da18fc29dc100fa9381a3b8b0ee301547477f691b5a93844a0a5b3e",
-      "state_changed_at": "2026-12-01T22:39:41Z",
+      "sha256": "389afd188287da772ab870ae34e7d7e9ec21e0b2608fb750d748f9208d253d16",
+      "state_changed_at": "2026-12-05T13:22:35Z",
       "url": "https://antigravity.google/docs/models/"
     },
     "antigravity-plans": {
@@ -597,12 +597,12 @@
       "hash_version": "visible-text-v1",
       "http_status": 200,
       "label": "Individual users deprecation details",
-      "last_modified": "Fri, 09 Oct 2026 22:52:17 GMT",
-      "last_success_at": "2026-11-03T11:56:33Z",
+      "last_modified": "Sat, 05 Dec 2026 05:25:12 GMT",
+      "last_success_at": "2026-12-05T13:22:27Z",
       "reviewed_at": "2026-10-17T19:28:05Z",
       "reviewed_sha256": "c86729fa45d6c1c2b0c34faa273989497ea2af850f5d9b44e83b81e203115afc",
-      "sha256": "6688f25fc40b0df51aada78e71ac826971da4fed3b20f7f5c384ceaa95619301",
-      "state_changed_at": "2026-11-03T11:56:33Z",
+      "sha256": "6db071db1702df6d0954b2d9ba667ff6a6fba567c4b436159c59590c50536580",
+      "state_changed_at": "2026-12-05T13:22:27Z",
       "url": "https://developers.google.com/gemini-code-assist/docs/deprecations/code-assist-individuals"
     },
     "google-ai-plan-benefits": {
@@ -612,14 +612,14 @@
       "error": null,
       "etag": null,
       "hash_version": "visible-text-v1",
-      "http_status": 304,
+      "http_status": 200,
       "label": "Google AI Plus / Pro / Ultra benefits",
-      "last_modified": "Wed, 02 Dec 2026 19:08:00 GMT",
-      "last_success_at": "2026-12-03T03:50:10Z",
+      "last_modified": "Fri, 04 Dec 2026 19:48:00 GMT",
+      "last_success_at": "2026-12-05T13:22:29Z",
       "reviewed_at": "2026-10-17T19:28:06Z",
       "reviewed_sha256": "15607bbc9297d0784a6dd50f1abc1dbd7c0ebd2956382fcd05cffc1cdd32edd9",
-      "sha256": "adea0cb3bc5f32e70f2202a928d1945cd86b7268ca3196381027f158d77a74f0",
-      "state_changed_at": "2026-12-03T03:50:10Z",
+      "sha256": "955666da03a1003084cec4d7f238e77dd6b9c5d0042d7ea5c2614cde79e469bf",
+      "state_changed_at": "2026-12-05T13:22:29Z",
       "url": "https://one.google.com/about/google-ai-plans/"
     },
     "google-ai-plus-current": {
@@ -632,11 +632,11 @@
       "http_status": 200,
       "label": "Google AI subscriptions (current US pricing and model access)",
       "last_modified": null,
-      "last_success_at": "2026-12-04T05:13:50Z",
+      "last_success_at": "2026-12-05T13:22:24Z",
       "reviewed_at": "2026-10-18T16:04:37Z",
       "reviewed_sha256": "7533f96d483fe6c97de878434f2c939f63eb9019e8bb8579ce6ce95bcd3c557c",
-      "sha256": "29d795dd1ce0feb64a142ed94522d98d0214b30516ae33b36b7b19c9bdc40165",
-      "state_changed_at": "2026-12-04T05:13:50Z",
+      "sha256": "c6892cb0b67c5fc6250955b6405ccd2c89991a052fe4bbb962ac0b0d7d7e80c5",
+      "state_changed_at": "2026-12-05T13:22:24Z",
       "url": "https://gemini.google/subscriptions/?currencyCode=USD"
     },
     "google-annual-plus": {
@@ -731,14 +731,14 @@
       "error": null,
       "etag": null,
       "hash_version": "visible-text-v1",
-      "http_status": 304,
+      "http_status": 200,
       "label": "Google AI plans",
-      "last_modified": "Wed, 02 Dec 2026 19:08:00 GMT",
-      "last_success_at": "2026-12-03T03:50:05Z",
+      "last_modified": "Fri, 04 Dec 2026 19:48:00 GMT",
+      "last_success_at": "2026-12-05T13:22:24Z",
       "reviewed_at": "2026-10-17T19:28:02Z",
       "reviewed_sha256": "15607bbc9297d0784a6dd50f1abc1dbd7c0ebd2956382fcd05cffc1cdd32edd9",
-      "sha256": "adea0cb3bc5f32e70f2202a928d1945cd86b7268ca3196381027f158d77a74f0",
-      "state_changed_at": "2026-12-03T03:50:05Z",
+      "sha256": "955666da03a1003084cec4d7f238e77dd6b9c5d0042d7ea5c2614cde79e469bf",
+      "state_changed_at": "2026-12-05T13:22:24Z",
       "url": "https://one.google.com/about/google-ai-plans/"
     },
     "google-student-offer": {
@@ -800,11 +800,11 @@
       "http_status": 200,
       "label": "ChatGPT agent mode availability and limits",
       "last_modified": null,
-      "last_success_at": "2026-12-04T05:13:56Z",
+      "last_success_at": "2026-12-05T13:22:30Z",
       "manual_verified_at": "2026-10-18",
       "reviewed_sha256": "4849d29ba37619e97eb890ac649b0cfad896be11a2e00c18c80de11c377a4921",
-      "sha256": "233d9336c365dcb3b71b07ca9a054979b8d9675eb9f7a558cdb10292a0e864a8",
-      "state_changed_at": "2026-12-04T05:13:56Z",
+      "sha256": "f7a5861cf83f6ed8a02d84fb0d22365cf581c44cf4494dccbd22474cf4cfa133",
+      "state_changed_at": "2026-12-05T13:22:30Z",
       "url": "https://help.openai.com/en/articles/11752874-chatgpt-agent"
     },
     "openai-codex": {
@@ -817,11 +817,11 @@
       "http_status": 200,
       "label": "Using Codex with a ChatGPT plan",
       "last_modified": null,
-      "last_success_at": "2026-12-04T05:13:48Z",
+      "last_success_at": "2026-12-05T13:22:20Z",
       "manual_verified_at": "2026-10-18",
       "reviewed_sha256": "b7b415a90cd3f967b4294479d3a0fb3f800ce7980533d8f143c372252056ef85",
-      "sha256": "bcf738d20e951e86763e28e0dcdd7958adb9b3e11c22cad2c6ee64c82a7125ae",
-      "state_changed_at": "2026-12-04T05:13:48Z",
+      "sha256": "ec3fa15e126d06a375b6ab14f9b3fafaf925471a36918ac697ddf237a520245f",
+      "state_changed_at": "2026-12-05T13:22:20Z",
       "url": "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan"
     },
     "openai-codex-usage": {
@@ -834,11 +834,11 @@
       "http_status": 200,
       "label": "Codex usage with GPT-6 Astra and GPT-6 models",
       "last_modified": null,
-      "last_success_at": "2026-12-04T05:13:48Z",
+      "last_success_at": "2026-12-05T13:22:21Z",
       "manual_verified_at": "2026-10-18",
       "reviewed_sha256": "532292c65879196460c8016961384b893eb2365c00cf50bc4dce77dd51af32a3",
-      "sha256": "614059d7640bbf0a0b2be7a8885bb51ffbbfdbd4e239161a370082d299101d63",
-      "state_changed_at": "2026-12-04T05:13:48Z",
+      "sha256": "b68df04c10ba6575e0b386d666045eab37e48770a0cf7ee4bbdb0152dbcb6ce0",
+      "state_changed_at": "2026-12-05T13:22:21Z",
       "url": "https://help.openai.com/en/articles/20001516-managing-usage-with-gpt-6-astra-in-work-and-codex"
     },
     "openai-current-pricing": {
@@ -851,11 +851,11 @@
       "http_status": 200,
       "label": "ChatGPT current plan comparison",
       "last_modified": null,
-      "last_success_at": "2026-12-04T05:13:59Z",
+      "last_success_at": "2026-12-05T13:22:33Z",
       "manual_verified_at": "2026-10-18",
       "reviewed_sha256": "8d7f1ab0ad3f2ae2af1a1ac767e617820f7eb781b7c82d760b8a0bf7bc6c0c9e",
-      "sha256": "d3130bad57cd5a20f8797bcb0d1c16514e7913383a1c768641685d150e727a05",
-      "state_changed_at": "2026-12-04T05:13:59Z",
+      "sha256": "d41dea4bf71606e25a97b64dc83b3d0be75821a44d7532bfb5610258c4804708",
+      "state_changed_at": "2026-12-05T13:22:33Z",
       "url": "https://chatgpt.com/pricing/?locale=en-US"
     },
     "openai-deep-research": {
@@ -868,11 +868,11 @@
       "http_status": 200,
       "label": "Deep research in ChatGPT",
       "last_modified": null,
-      "last_success_at": "2026-12-04T05:13:57Z",
+      "last_success_at": "2026-12-05T13:22:31Z",
       "manual_verified_at": "2026-10-18",
       "reviewed_sha256": "c022726fa30c0d1b24b747d89e03a9f8886322aeec0d4a9b14d4a8f5a80b781b",
-      "sha256": "216e4bed8678d985c70f266151b0626831e7cb7c2c093f0bee794ec3151ddfcb",
-      "state_changed_at": "2026-12-04T05:13:57Z",
+      "sha256": "b13cbbe02b6b20835cc8d793265ea5e42de493ca0293c7a5adfac8c642e6c825",
+      "state_changed_at": "2026-12-05T13:22:31Z",
       "url": "https://help.openai.com/en/articles/10500283-deep-research-in-chatgpt"
     },
     "openai-flexible-usage": {
@@ -885,11 +885,11 @@
       "http_status": 200,
       "label": "Flexible usage credits for ChatGPT personal plans",
       "last_modified": null,
-      "last_success_at": "2026-12-04T05:13:58Z",
+      "last_success_at": "2026-12-05T13:22:32Z",
       "manual_verified_at": "2026-10-18",
       "reviewed_sha256": "9c7c7f1f4ebf06f152b46156341e40c8b64df8bf474b27a012624c6709c18968",
-      "sha256": "98c1866b10ccb62cdf70c1a4ede2600bb8b307c171cf7e8ba04fa4ce40243eed",
-      "state_changed_at": "2026-12-04T05:13:58Z",
+      "sha256": "261102986b789357fa0ba28297b4fbff47e4daa973767b5561bfd8a3713f5c44",
+      "state_changed_at": "2026-12-05T13:22:32Z",
       "url": "https://help.openai.com/en/articles/12642688"
     },
     "openai-go": {
@@ -902,11 +902,11 @@
       "http_status": 200,
       "label": "ChatGPT Go plan",
       "last_modified": null,
-      "last_success_at": "2026-12-04T05:13:47Z",
+      "last_success_at": "2026-12-05T13:22:20Z",
       "manual_verified_at": "2026-10-18",
       "reviewed_sha256": "06f0e87ce00bfb5de33cb0605b16b23a6a556cf1509c6e548202d1e8af2150b9",
-      "sha256": "1c0e2d9ea651282fdca712d14eccc7d96e2d5d4cf28c7067f8df5e442e26453a",
-      "state_changed_at": "2026-12-04T05:13:47Z",
+      "sha256": "a3b3e6021603d799d9b04eb6befc8c29d8e91314f7918fbb97d478c8ec3d9b3f",
+      "state_changed_at": "2026-12-05T13:22:20Z",
       "url": "https://help.openai.com/en/articles/11989085-what-is-chatgpt-go"
     },
     "openai-models": {
@@ -919,11 +919,11 @@
       "http_status": 200,
       "label": "Models in ChatGPT",
       "last_modified": null,
-      "last_success_at": "2026-12-04T05:13:48Z",
+      "last_success_at": "2026-12-05T13:22:22Z",
       "manual_verified_at": "2026-10-18",
       "reviewed_sha256": "4811345c4ed01dfb4f6d4d6a905a405fd690f745e557981cb28c26fbfda70e98",
-      "sha256": "f202ba00edb9449d7317b1884657933fb75a82bc8f2ad708940c141775a02bf8",
-      "state_changed_at": "2026-12-04T05:13:48Z",
+      "sha256": "a13147b3c368df561b78c24749658d7bb5209d0021009dfc454e463735bc9e6f",
+      "state_changed_at": "2026-12-05T13:22:22Z",
       "url": "https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt"
     },
     "openai-plus": {
@@ -936,11 +936,11 @@
       "http_status": 200,
       "label": "ChatGPT Plus plan",
       "last_modified": null,
-      "last_success_at": "2026-12-04T05:13:48Z",
+      "last_success_at": "2026-12-05T13:22:20Z",
       "manual_verified_at": "2026-10-18",
       "reviewed_sha256": "2086043629c36435316e61eaff6f3c321e8de557de1844802ec920af9b62882e",
-      "sha256": "bbb3f85e3cd011121a6fb3f2f654ec102e53b5e89236c7e8d5a6ae7efc89ace4",
-      "state_changed_at": "2026-12-04T05:13:48Z",
+      "sha256": "cbe15fb1fcf0f02d570581c03bb5e7c4e81e0ebec5ad382d00caedf35350d069",
+      "state_changed_at": "2026-12-05T13:22:20Z",
       "url": "https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus"
     },
     "openai-work": {
@@ -953,11 +953,11 @@
       "http_status": 200,
       "label": "ChatGPT Work and Codex",
       "last_modified": null,
-      "last_success_at": "2026-12-04T05:13:57Z",
+      "last_success_at": "2026-12-05T13:22:30Z",
       "manual_verified_at": "2026-10-18",
       "reviewed_sha256": "6f625219ccccecef4f32de007da624173da9c45d21029e8eeb06866aee6534a5",
-      "sha256": "233d9336c365dcb3b71b07ca9a054979b8d9675eb9f7a558cdb10292a0e864a8",
-      "state_changed_at": "2026-12-04T05:13:57Z",
+      "sha256": "f7a5861cf83f6ed8a02d84fb0d22365cf581c44cf4494dccbd22474cf4cfa133",
+      "state_changed_at": "2026-12-05T13:22:30Z",
       "url": "https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex"
     },
     "openai-work-rollout": {
@@ -970,11 +970,11 @@
       "http_status": 200,
       "label": "ChatGPT Work rollout on paid plans",
       "last_modified": null,
-      "last_success_at": "2026-12-04T05:13:57Z",
+      "last_success_at": "2026-12-05T13:22:31Z",
       "manual_verified_at": "2026-10-18",
       "reviewed_sha256": "29fb34879c6bae7d54aa705d46737f766416031d37be5b1d812a77e21820c82a",
-      "sha256": "1f4c27f5a546ae33db04e1d0e9606898a9787d6d86291a4e2bae7e4a702d5eab",
-      "state_changed_at": "2026-12-04T05:13:57Z",
+      "sha256": "51ed56413606d76f03fa72340d76683d139d3c9f4fc96d95e6adb56636c74c5a",
+      "state_changed_at": "2026-12-05T13:22:31Z",
       "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
     },
     "xai-build": {
@@ -987,11 +987,11 @@
       "http_status": 200,
       "label": "Grok Build CLI announcement",
       "last_modified": null,
-      "last_success_at": "2026-12-03T03:50:09Z",
+      "last_success_at": "2026-12-05T13:22:28Z",
       "reviewed_at": "2026-10-17T19:28:06Z",
       "reviewed_sha256": "53e5487afab6f2c7e294cf5d10ee666a716ebbefc027f77a6662b7eb35f95e59",
-      "sha256": "c89534a14acd9e80e2717c4bc497407ec8051f7400cdd0853e79fea037576797",
-      "state_changed_at": "2026-12-03T03:50:09Z",
+      "sha256": "6553d9aee0e4dece0eba62e23ba8efbdb25e0c7488b034a695e90f8488ed3bd7",
+      "state_changed_at": "2026-12-05T13:22:28Z",
       "url": "https://x.ai/news/grok-build-cli"
     },
     "xai-build-all": {
@@ -1004,11 +1004,11 @@
       "http_status": 200,
       "label": "Grok Build web and mobile availability",
       "last_modified": null,
-      "last_success_at": "2026-12-03T03:50:10Z",
+      "last_success_at": "2026-12-05T13:22:29Z",
       "reviewed_at": "2026-10-17T19:28:06Z",
       "reviewed_sha256": "c4f3e76bb9b111f27a7d25bfa2af44135fb21ee7e3939049776411bb5d936986",
-      "sha256": "401830d8422e846b9635316329921a05200d8e6734384266b1b4acbdc8cd3146",
-      "state_changed_at": "2026-12-03T03:50:10Z",
+      "sha256": "b33693b7ec7c006829a50a5c213c6599bd44d3faabf3b3dc1f7b8d27d1540be9",
+      "state_changed_at": "2026-12-05T13:22:29Z",
       "url": "https://x.ai/news/grok-build-for-everyone"
     },
     "xai-faq": {

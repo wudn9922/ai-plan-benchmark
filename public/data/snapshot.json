@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "region": "US",
   "currency": "USD",
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "index_versions": {
     "intelligence_api": "5",
     "intelligence_methodology": "v4.3.2",
@@ -4848,12 +4848,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 202.0,
+        "output_tokens_per_second": 207.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -4965,12 +4965,12 @@
         "cache_write_per_million_usd": 2.5
       },
       "performance": {
-        "output_tokens_per_second": 126.0,
+        "output_tokens_per_second": 122.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-08T15:30:20Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -5004,12 +5004,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 74.0,
+        "output_tokens_per_second": 76.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -5043,12 +5043,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 472.0,
+        "output_tokens_per_second": 476.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -5082,12 +5082,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 83.0,
+        "output_tokens_per_second": 72.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -5160,12 +5160,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 103.0,
+        "output_tokens_per_second": 113.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -5277,12 +5277,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 195.0,
+        "output_tokens_per_second": 193.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -5433,12 +5433,12 @@
         "cache_write_per_million_usd": 2.5
       },
       "performance": {
-        "output_tokens_per_second": 99.0,
+        "output_tokens_per_second": 101.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -5628,12 +5628,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 129.0,
+        "output_tokens_per_second": 128.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-08T15:30:20Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -5667,12 +5667,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 312.0,
+        "output_tokens_per_second": 345.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -5706,12 +5706,12 @@
         "cache_write_per_million_usd": 0.25
       },
       "performance": {
-        "output_tokens_per_second": 113.0,
+        "output_tokens_per_second": 115.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-08T15:30:20Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -5745,12 +5745,12 @@
         "cache_write_per_million_usd": 12.5
       },
       "performance": {
-        "output_tokens_per_second": 53.0,
+        "output_tokens_per_second": 55.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -5823,12 +5823,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 287.0,
+        "output_tokens_per_second": 290.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -6018,12 +6018,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 178.0,
+        "output_tokens_per_second": 177.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-08T15:30:20Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -6096,12 +6096,12 @@
         "cache_write_per_million_usd": 2.5
       },
       "performance": {
-        "output_tokens_per_second": 53.0,
+        "output_tokens_per_second": 46.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -6135,12 +6135,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 103.0,
+        "output_tokens_per_second": 102.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -6174,12 +6174,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 415.0,
+        "output_tokens_per_second": 434.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -6213,12 +6213,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 120.0,
+        "output_tokens_per_second": 113.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -6369,12 +6369,12 @@
         "cache_write_per_million_usd": 3.0
       },
       "performance": {
-        "output_tokens_per_second": 122.0,
+        "output_tokens_per_second": 136.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -6486,12 +6486,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 97.0,
+        "output_tokens_per_second": 96.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-07T15:22:48Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -6642,12 +6642,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 243.0,
+        "output_tokens_per_second": 238.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -6681,12 +6681,12 @@
         "cache_write_per_million_usd": 1.25
       },
       "performance": {
-        "output_tokens_per_second": 67.0,
+        "output_tokens_per_second": 65.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -6720,12 +6720,12 @@
         "cache_write_per_million_usd": 4.0
       },
       "performance": {
-        "output_tokens_per_second": 92.0,
+        "output_tokens_per_second": 94.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -6798,12 +6798,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 130.0,
+        "output_tokens_per_second": 126.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -6837,12 +6837,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 38.0,
+        "output_tokens_per_second": 42.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -6876,12 +6876,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 154.0,
+        "output_tokens_per_second": 156.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -6993,12 +6993,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 59.0,
+        "output_tokens_per_second": 58.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-06T13:30:22Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -7227,12 +7227,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 37.0,
+        "output_tokens_per_second": 36.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-08T15:30:20Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -7305,12 +7305,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 60.0,
+        "output_tokens_per_second": 61.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-08T15:30:20Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -7344,12 +7344,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 145.0,
+        "output_tokens_per_second": 141.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -7383,12 +7383,12 @@
         "cache_write_per_million_usd": 6.25
       },
       "performance": {
-        "output_tokens_per_second": 49.0,
+        "output_tokens_per_second": 51.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -7461,12 +7461,12 @@
         "cache_write_per_million_usd": 2.5
       },
       "performance": {
-        "output_tokens_per_second": 62.0,
+        "output_tokens_per_second": 65.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -7617,12 +7617,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 213.0,
+        "output_tokens_per_second": 240.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -7656,12 +7656,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 250.0,
+        "output_tokens_per_second": 263.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -7734,12 +7734,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 157.0,
+        "output_tokens_per_second": 142.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -7812,12 +7812,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 139.0,
+        "output_tokens_per_second": 141.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -7851,12 +7851,51 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 133.0,
+        "output_tokens_per_second": 155.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
+      "source_kind": "official",
+      "data_origin": "aa_free_api"
+    },
+    {
+      "id": "17ea162c-86d3-46cb-8809-09fbc658e2aa",
+      "provider": "Microsoft",
+      "name": "MAI Code 2",
+      "version": null,
+      "retired": false,
+      "indices": {
+        "intelligence": null,
+        "coding": null,
+        "agentic": null,
+        "finance_accounting": null,
+        "strategy_ops": null,
+        "legal": null,
+        "healthcare_medical": null,
+        "engineering": null,
+        "economics": null
+      },
+      "intelligence_cost_per_task_usd": null,
+      "intelligence_cost_model_id": "17ea162c-86d3-46cb-8809-09fbc658e2aa",
+      "intelligence_cost_model_name": "MAI Code 2",
+      "intelligence_cost_model_version": null,
+      "intelligence_cost_reasoning": "unknown",
+      "intelligence_cost_benchmark_version": "5",
+      "api_pricing": {
+        "input_per_million_usd": null,
+        "output_per_million_usd": null,
+        "cache_read_per_million_usd": null,
+        "cache_write_per_million_usd": null
+      },
+      "performance": {
+        "output_tokens_per_second": null,
+        "time_to_first_token_ms": null
+      },
+      "benchmarks": [],
+      "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -7968,12 +8007,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 63.0,
+        "output_tokens_per_second": 62.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -8046,12 +8085,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 150.0,
+        "output_tokens_per_second": 110.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -8124,12 +8163,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 123.0,
+        "output_tokens_per_second": 121.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -8397,12 +8436,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 309.0,
+        "output_tokens_per_second": 312.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -8475,12 +8514,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 73.0,
+        "output_tokens_per_second": 72.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -8553,12 +8592,12 @@
         "cache_write_per_million_usd": 12.5
       },
       "performance": {
-        "output_tokens_per_second": 54.0,
+        "output_tokens_per_second": 52.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-08T15:30:20Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -8709,12 +8748,12 @@
         "cache_write_per_million_usd": 0.13
       },
       "performance": {
-        "output_tokens_per_second": 162.0,
+        "output_tokens_per_second": 160.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -8748,12 +8787,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 93.0,
+        "output_tokens_per_second": 100.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -8787,12 +8826,12 @@
         "cache_write_per_million_usd": 6.25
       },
       "performance": {
-        "output_tokens_per_second": 49.0,
+        "output_tokens_per_second": 51.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -8826,12 +8865,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 155.0,
+        "output_tokens_per_second": 158.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -8904,12 +8943,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 407.0,
+        "output_tokens_per_second": 416.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -8982,12 +9021,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 127.0,
+        "output_tokens_per_second": 130.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -9138,12 +9177,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 354.0,
+        "output_tokens_per_second": 353.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -9177,12 +9216,12 @@
         "cache_write_per_million_usd": 2.5
       },
       "performance": {
-        "output_tokens_per_second": 78.0,
+        "output_tokens_per_second": 77.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -9333,12 +9372,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 43.0,
+        "output_tokens_per_second": 44.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -9372,12 +9411,12 @@
         "cache_write_per_million_usd": 6.25
       },
       "performance": {
-        "output_tokens_per_second": 46.0,
+        "output_tokens_per_second": 48.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -9489,12 +9528,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 169.0,
+        "output_tokens_per_second": 173.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -9567,12 +9606,12 @@
         "cache_write_per_million_usd": 2.5
       },
       "performance": {
-        "output_tokens_per_second": 94.0,
+        "output_tokens_per_second": 93.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -9606,12 +9645,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 116.0,
+        "output_tokens_per_second": 120.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -9645,12 +9684,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 89.0,
+        "output_tokens_per_second": 100.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -9723,12 +9762,12 @@
         "cache_write_per_million_usd": 0.38
       },
       "performance": {
-        "output_tokens_per_second": 100.0,
+        "output_tokens_per_second": 98.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -9762,12 +9801,12 @@
         "cache_write_per_million_usd": 0.7
       },
       "performance": {
-        "output_tokens_per_second": 102.0,
+        "output_tokens_per_second": 101.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -9801,12 +9840,12 @@
         "cache_write_per_million_usd": 2.5
       },
       "performance": {
-        "output_tokens_per_second": 63.0,
+        "output_tokens_per_second": 56.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -9918,12 +9957,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 114.0,
+        "output_tokens_per_second": 112.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -9957,12 +9996,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 329.0,
+        "output_tokens_per_second": 344.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -9996,12 +10035,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 102.0,
+        "output_tokens_per_second": 107.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -10152,12 +10191,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 392.0,
+        "output_tokens_per_second": 379.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -10191,12 +10230,12 @@
         "cache_write_per_million_usd": 3.0
       },
       "performance": {
-        "output_tokens_per_second": 122.0,
+        "output_tokens_per_second": 136.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -10308,12 +10347,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 99.0,
+        "output_tokens_per_second": 71.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -10464,12 +10503,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 74.0,
+        "output_tokens_per_second": 59.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -10698,12 +10737,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 172.0,
+        "output_tokens_per_second": 171.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -10737,12 +10776,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 157.0,
+        "output_tokens_per_second": 179.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -10815,12 +10854,12 @@
         "cache_write_per_million_usd": 5.0
       },
       "performance": {
-        "output_tokens_per_second": 95.0,
+        "output_tokens_per_second": 96.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-08T15:30:20Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -11049,12 +11088,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 59.0,
+        "output_tokens_per_second": 58.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -11166,12 +11205,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 55.0,
+        "output_tokens_per_second": 56.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -11361,12 +11400,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 279.0,
+        "output_tokens_per_second": 281.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -11439,12 +11478,12 @@
         "cache_write_per_million_usd": 1.36
       },
       "performance": {
-        "output_tokens_per_second": 102.0,
+        "output_tokens_per_second": 94.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -11556,12 +11595,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 71.0,
+        "output_tokens_per_second": 66.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -11634,12 +11673,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 208.0,
+        "output_tokens_per_second": 221.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -11673,12 +11712,12 @@
         "cache_write_per_million_usd": 0.13
       },
       "performance": {
-        "output_tokens_per_second": 158.0,
+        "output_tokens_per_second": 153.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -11751,12 +11790,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 146.0,
+        "output_tokens_per_second": 147.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -11868,12 +11907,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 180.0,
+        "output_tokens_per_second": 196.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -11946,12 +11985,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 56.0,
+        "output_tokens_per_second": 55.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -12024,12 +12063,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 186.0,
+        "output_tokens_per_second": 166.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -12063,12 +12102,12 @@
         "cache_write_per_million_usd": 12.5
       },
       "performance": {
-        "output_tokens_per_second": 55.0,
+        "output_tokens_per_second": 56.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -12102,12 +12141,12 @@
         "cache_write_per_million_usd": 2.5
       },
       "performance": {
-        "output_tokens_per_second": 51.0,
+        "output_tokens_per_second": 47.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -12141,12 +12180,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 55.0,
+        "output_tokens_per_second": 48.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -12375,12 +12414,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 108.0,
+        "output_tokens_per_second": 119.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -12414,12 +12453,12 @@
         "cache_write_per_million_usd": 12.5
       },
       "performance": {
-        "output_tokens_per_second": 67.0,
+        "output_tokens_per_second": 68.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -12502,6 +12541,45 @@
       "data_origin": "aa_free_api"
     },
     {
+      "id": "3f4da354-bff9-4ed7-97a2-2fdbaa3005b8",
+      "provider": "MiniMax",
+      "name": "MiniMax-M4 (Medium)",
+      "version": null,
+      "retired": false,
+      "indices": {
+        "intelligence": 41.0,
+        "coding": null,
+        "agentic": null,
+        "finance_accounting": 46.0,
+        "strategy_ops": 51.0,
+        "legal": 40.0,
+        "healthcare_medical": null,
+        "engineering": 44.0,
+        "economics": 43.0
+      },
+      "intelligence_cost_per_task_usd": 1.43,
+      "intelligence_cost_model_id": "3f4da354-bff9-4ed7-97a2-2fdbaa3005b8",
+      "intelligence_cost_model_name": "MiniMax-M4 (Medium)",
+      "intelligence_cost_model_version": null,
+      "intelligence_cost_reasoning": "unknown",
+      "intelligence_cost_benchmark_version": "5",
+      "api_pricing": {
+        "input_per_million_usd": 0.8,
+        "output_per_million_usd": 3.1,
+        "cache_read_per_million_usd": null,
+        "cache_write_per_million_usd": null
+      },
+      "performance": {
+        "output_tokens_per_second": 76.0,
+        "time_to_first_token_ms": null
+      },
+      "benchmarks": [],
+      "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
+      "source_updated_at": "2026-12-10T19:42:48Z",
+      "source_kind": "official",
+      "data_origin": "aa_free_api"
+    },
+    {
       "id": "3fd96175-4ef1-434c-8795-f873aec2abc1",
       "provider": "Mistral",
       "name": "Mistral Small 4 (Reasoning)",
@@ -12531,12 +12609,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 162.0,
+        "output_tokens_per_second": 151.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -12609,12 +12687,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 67.0,
+        "output_tokens_per_second": 69.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -12648,12 +12726,12 @@
         "cache_write_per_million_usd": 6.25
       },
       "performance": {
-        "output_tokens_per_second": 46.0,
+        "output_tokens_per_second": 47.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -12687,12 +12765,12 @@
         "cache_write_per_million_usd": 0.13
       },
       "performance": {
-        "output_tokens_per_second": 179.0,
+        "output_tokens_per_second": 183.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-08T15:30:20Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -12804,12 +12882,12 @@
         "cache_write_per_million_usd": 0.25
       },
       "performance": {
-        "output_tokens_per_second": 118.0,
+        "output_tokens_per_second": 115.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -12843,12 +12921,12 @@
         "cache_write_per_million_usd": 0.13
       },
       "performance": {
-        "output_tokens_per_second": 159.0,
+        "output_tokens_per_second": 153.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -13116,12 +13194,12 @@
         "cache_write_per_million_usd": 6.25
       },
       "performance": {
-        "output_tokens_per_second": 36.0,
+        "output_tokens_per_second": 37.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-08T15:30:20Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -13155,12 +13233,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 51.0,
+        "output_tokens_per_second": 53.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -13194,12 +13272,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 30.0,
+        "output_tokens_per_second": 29.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -13233,12 +13311,12 @@
         "cache_write_per_million_usd": 5.0
       },
       "performance": {
-        "output_tokens_per_second": 73.0,
+        "output_tokens_per_second": 75.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -13272,12 +13350,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 144.0,
+        "output_tokens_per_second": 88.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -13428,12 +13506,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 45.0,
+        "output_tokens_per_second": 47.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -13467,12 +13545,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 313.0,
+        "output_tokens_per_second": 333.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-08T15:30:20Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -13584,12 +13662,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 152.0,
+        "output_tokens_per_second": 155.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-08T15:30:20Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -13779,12 +13857,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 107.0,
+        "output_tokens_per_second": 97.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -13818,12 +13896,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 69.0,
+        "output_tokens_per_second": 67.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -13857,12 +13935,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 88.0,
+        "output_tokens_per_second": 85.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -13896,12 +13974,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 63.0,
+        "output_tokens_per_second": 62.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -13935,12 +14013,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 77.0,
+        "output_tokens_per_second": 76.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -14130,12 +14208,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 55.0,
+        "output_tokens_per_second": 56.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -14286,12 +14364,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 92.0,
+        "output_tokens_per_second": 90.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -14325,12 +14403,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 188.0,
+        "output_tokens_per_second": 192.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -14520,12 +14598,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 52.0,
+        "output_tokens_per_second": 55.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -14715,12 +14793,12 @@
         "cache_write_per_million_usd": 2.5
       },
       "performance": {
-        "output_tokens_per_second": 125.0,
+        "output_tokens_per_second": 126.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -14793,12 +14871,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 64.0,
+        "output_tokens_per_second": 58.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-08T15:30:20Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -14910,12 +14988,12 @@
         "cache_write_per_million_usd": 6.25
       },
       "performance": {
-        "output_tokens_per_second": 39.0,
+        "output_tokens_per_second": 40.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-08T15:30:20Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -15027,12 +15105,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 124.0,
+        "output_tokens_per_second": 125.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -15144,12 +15222,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 208.0,
+        "output_tokens_per_second": 199.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -15300,12 +15378,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 102.0,
+        "output_tokens_per_second": 98.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -15339,12 +15417,12 @@
         "cache_write_per_million_usd": 0.25
       },
       "performance": {
-        "output_tokens_per_second": 115.0,
+        "output_tokens_per_second": 112.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -15417,12 +15495,12 @@
         "cache_write_per_million_usd": 10.0
       },
       "performance": {
-        "output_tokens_per_second": 95.0,
+        "output_tokens_per_second": 93.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -15456,12 +15534,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 101.0,
+        "output_tokens_per_second": 109.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -15534,12 +15612,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 334.0,
+        "output_tokens_per_second": 340.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -15690,12 +15768,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 77.0,
+        "output_tokens_per_second": 71.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -15729,12 +15807,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 45.0,
+        "output_tokens_per_second": 47.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -15846,12 +15924,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 79.0,
+        "output_tokens_per_second": 80.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -15963,12 +16041,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 272.0,
+        "output_tokens_per_second": 264.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -16041,12 +16119,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 59.0,
+        "output_tokens_per_second": 60.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -16080,12 +16158,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 176.0,
+        "output_tokens_per_second": 172.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-07T15:22:48Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -16119,12 +16197,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 42.0,
+        "output_tokens_per_second": 41.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-08T15:30:20Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -16236,12 +16314,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 176.0,
+        "output_tokens_per_second": 170.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -16275,12 +16353,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 77.0,
+        "output_tokens_per_second": 83.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-08T15:30:20Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -16587,12 +16665,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 43.0,
+        "output_tokens_per_second": 41.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -16626,12 +16704,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 85.0,
+        "output_tokens_per_second": 86.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -16665,12 +16743,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 110.0,
+        "output_tokens_per_second": 98.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -16704,12 +16782,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 73.0,
+        "output_tokens_per_second": 76.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -17055,12 +17133,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 173.0,
+        "output_tokens_per_second": 178.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -17133,12 +17211,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 305.0,
+        "output_tokens_per_second": 312.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -17172,12 +17250,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 209.0,
+        "output_tokens_per_second": 237.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -17211,12 +17289,12 @@
         "cache_write_per_million_usd": 0.13
       },
       "performance": {
-        "output_tokens_per_second": 153.0,
+        "output_tokens_per_second": 151.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -17289,12 +17367,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 132.0,
+        "output_tokens_per_second": 129.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -17406,12 +17484,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 147.0,
+        "output_tokens_per_second": 87.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -17445,12 +17523,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 75.0,
+        "output_tokens_per_second": 76.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-07T15:22:48Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -17484,12 +17562,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 30.0,
+        "output_tokens_per_second": 29.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -17562,12 +17640,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 101.0,
+        "output_tokens_per_second": 103.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -17601,12 +17679,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 259.0,
+        "output_tokens_per_second": 265.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-08T15:30:20Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -17718,12 +17796,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 377.0,
+        "output_tokens_per_second": 391.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -17757,12 +17835,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 190.0,
+        "output_tokens_per_second": 189.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-08T15:30:20Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -17796,12 +17874,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 63.0,
+        "output_tokens_per_second": 57.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -17874,12 +17952,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 331.0,
+        "output_tokens_per_second": 360.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -17952,12 +18030,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 68.0,
+        "output_tokens_per_second": 66.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -18030,12 +18108,51 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 199.0,
+        "output_tokens_per_second": 193.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
+      "source_kind": "official",
+      "data_origin": "aa_free_api"
+    },
+    {
+      "id": "6ce80dcf-e45f-448b-b3e7-00a3109617eb",
+      "provider": "MiniMax",
+      "name": "MiniMax-M4 (Xhigh)",
+      "version": null,
+      "retired": false,
+      "indices": {
+        "intelligence": 42.0,
+        "coding": null,
+        "agentic": null,
+        "finance_accounting": 47.0,
+        "strategy_ops": 53.0,
+        "legal": 41.0,
+        "healthcare_medical": null,
+        "engineering": 45.0,
+        "economics": 44.0
+      },
+      "intelligence_cost_per_task_usd": 1.81,
+      "intelligence_cost_model_id": "6ce80dcf-e45f-448b-b3e7-00a3109617eb",
+      "intelligence_cost_model_name": "MiniMax-M4 (Xhigh)",
+      "intelligence_cost_model_version": null,
+      "intelligence_cost_reasoning": "unknown",
+      "intelligence_cost_benchmark_version": "5",
+      "api_pricing": {
+        "input_per_million_usd": 0.8,
+        "output_per_million_usd": 3.1,
+        "cache_read_per_million_usd": null,
+        "cache_write_per_million_usd": null
+      },
+      "performance": {
+        "output_tokens_per_second": 79.0,
+        "time_to_first_token_ms": null
+      },
+      "benchmarks": [],
+      "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -18186,12 +18303,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 66.0,
+        "output_tokens_per_second": 64.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-08T15:30:20Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -18225,12 +18342,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 121.0,
+        "output_tokens_per_second": 116.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -18264,12 +18381,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 157.0,
+        "output_tokens_per_second": 147.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -18381,12 +18498,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 69.0,
+        "output_tokens_per_second": 65.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -18459,12 +18576,12 @@
         "cache_write_per_million_usd": 0.13
       },
       "performance": {
-        "output_tokens_per_second": 167.0,
+        "output_tokens_per_second": 159.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -18498,12 +18615,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 79.0,
+        "output_tokens_per_second": 77.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -18537,12 +18654,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 163.0,
+        "output_tokens_per_second": 156.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -18615,12 +18732,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 133.0,
+        "output_tokens_per_second": 130.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -18693,12 +18810,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 70.0,
+        "output_tokens_per_second": 66.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -18849,12 +18966,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 179.0,
+        "output_tokens_per_second": 173.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -18888,12 +19005,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 295.0,
+        "output_tokens_per_second": 309.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -19044,12 +19161,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 272.0,
+        "output_tokens_per_second": 270.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -19083,12 +19200,12 @@
         "cache_write_per_million_usd": 0.75
       },
       "performance": {
-        "output_tokens_per_second": 121.0,
+        "output_tokens_per_second": 127.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -19161,12 +19278,12 @@
         "cache_write_per_million_usd": 10.0
       },
       "performance": {
-        "output_tokens_per_second": 49.0,
+        "output_tokens_per_second": 45.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-08T15:30:20Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -19356,12 +19473,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 134.0,
+        "output_tokens_per_second": 113.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -19395,12 +19512,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 672.0,
+        "output_tokens_per_second": 634.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -19434,12 +19551,12 @@
         "cache_write_per_million_usd": 10.0
       },
       "performance": {
-        "output_tokens_per_second": 81.0,
+        "output_tokens_per_second": 79.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -19473,12 +19590,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 124.0,
+        "output_tokens_per_second": 137.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -19512,12 +19629,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 162.0,
+        "output_tokens_per_second": 168.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -19551,12 +19668,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 327.0,
+        "output_tokens_per_second": 314.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -19590,12 +19707,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 178.0,
+        "output_tokens_per_second": 176.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-08T15:30:20Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -19668,12 +19785,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 415.0,
+        "output_tokens_per_second": 357.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -19824,12 +19941,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 203.0,
+        "output_tokens_per_second": 217.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -19941,12 +20058,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 68.0,
+        "output_tokens_per_second": 63.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -19980,12 +20097,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 358.0,
+        "output_tokens_per_second": 347.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -20175,12 +20292,12 @@
         "cache_write_per_million_usd": 6.25
       },
       "performance": {
-        "output_tokens_per_second": 118.0,
+        "output_tokens_per_second": 115.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -20214,12 +20331,12 @@
         "cache_write_per_million_usd": 3.0
       },
       "performance": {
-        "output_tokens_per_second": 130.0,
+        "output_tokens_per_second": 137.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -20253,12 +20370,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 194.0,
+        "output_tokens_per_second": 211.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-08T15:30:20Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -20292,12 +20409,12 @@
         "cache_write_per_million_usd": 0.13
       },
       "performance": {
-        "output_tokens_per_second": 230.0,
+        "output_tokens_per_second": 229.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -20331,12 +20448,12 @@
         "cache_write_per_million_usd": 0.13
       },
       "performance": {
-        "output_tokens_per_second": 160.0,
+        "output_tokens_per_second": 151.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -20526,12 +20643,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 185.0,
+        "output_tokens_per_second": 183.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -20565,12 +20682,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 46.0,
+        "output_tokens_per_second": 47.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-08T15:30:20Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -20604,12 +20721,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 89.0,
+        "output_tokens_per_second": 86.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -20643,12 +20760,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 1446.0,
+        "output_tokens_per_second": 1462.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -20799,12 +20916,12 @@
         "cache_write_per_million_usd": 2.5
       },
       "performance": {
-        "output_tokens_per_second": 99.0,
+        "output_tokens_per_second": 95.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -20838,12 +20955,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 82.0,
+        "output_tokens_per_second": 75.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -20994,12 +21111,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 43.0,
+        "output_tokens_per_second": 41.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -21072,12 +21189,12 @@
         "cache_write_per_million_usd": 2.5
       },
       "performance": {
-        "output_tokens_per_second": 62.0,
+        "output_tokens_per_second": 53.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -21150,12 +21267,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 95.0,
+        "output_tokens_per_second": 74.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -21423,12 +21540,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 91.0,
+        "output_tokens_per_second": 93.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -21462,12 +21579,12 @@
         "cache_write_per_million_usd": 0.25
       },
       "performance": {
-        "output_tokens_per_second": 116.0,
+        "output_tokens_per_second": 113.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -21579,12 +21696,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 57.0,
+        "output_tokens_per_second": 55.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -21618,12 +21735,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 152.0,
+        "output_tokens_per_second": 161.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -21657,12 +21774,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 250.0,
+        "output_tokens_per_second": 281.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -21852,12 +21969,12 @@
         "cache_write_per_million_usd": 0.75
       },
       "performance": {
-        "output_tokens_per_second": 116.0,
+        "output_tokens_per_second": 120.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -21891,12 +22008,12 @@
         "cache_write_per_million_usd": 6.25
       },
       "performance": {
-        "output_tokens_per_second": 110.0,
+        "output_tokens_per_second": 120.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -21940,6 +22057,45 @@
       "data_origin": "aa_free_api"
     },
     {
+      "id": "8b911410-c083-4fc9-99a1-333b89c2bfa8",
+      "provider": "Microsoft",
+      "name": "MAI Code 2.1",
+      "version": null,
+      "retired": false,
+      "indices": {
+        "intelligence": null,
+        "coding": null,
+        "agentic": null,
+        "finance_accounting": null,
+        "strategy_ops": null,
+        "legal": null,
+        "healthcare_medical": null,
+        "engineering": null,
+        "economics": null
+      },
+      "intelligence_cost_per_task_usd": null,
+      "intelligence_cost_model_id": "8b911410-c083-4fc9-99a1-333b89c2bfa8",
+      "intelligence_cost_model_name": "MAI Code 2.1",
+      "intelligence_cost_model_version": null,
+      "intelligence_cost_reasoning": "unknown",
+      "intelligence_cost_benchmark_version": "5",
+      "api_pricing": {
+        "input_per_million_usd": null,
+        "output_per_million_usd": null,
+        "cache_read_per_million_usd": null,
+        "cache_write_per_million_usd": null
+      },
+      "performance": {
+        "output_tokens_per_second": null,
+        "time_to_first_token_ms": null
+      },
+      "benchmarks": [],
+      "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
+      "source_updated_at": "2026-12-10T19:42:48Z",
+      "source_kind": "official",
+      "data_origin": "aa_free_api"
+    },
+    {
       "id": "8c1be908-67b6-4cf4-ba08-83ddbe44fde3",
       "provider": "OpenAI",
       "name": "GPT-4o (Aug '24)",
@@ -21969,12 +22125,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 133.0,
+        "output_tokens_per_second": 127.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -22203,12 +22359,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 166.0,
+        "output_tokens_per_second": 157.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -22281,12 +22437,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 42.0,
+        "output_tokens_per_second": 43.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-06T13:30:22Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -22359,12 +22515,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 266.0,
+        "output_tokens_per_second": 264.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -22554,12 +22710,12 @@
         "cache_write_per_million_usd": 4.0
       },
       "performance": {
-        "output_tokens_per_second": 92.0,
+        "output_tokens_per_second": 104.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -22593,12 +22749,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 77.0,
+        "output_tokens_per_second": 89.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -22632,12 +22788,12 @@
         "cache_write_per_million_usd": 3.75
       },
       "performance": {
-        "output_tokens_per_second": 61.0,
+        "output_tokens_per_second": 63.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -22671,12 +22827,12 @@
         "cache_write_per_million_usd": 3.75
       },
       "performance": {
-        "output_tokens_per_second": 54.0,
+        "output_tokens_per_second": 60.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -22788,12 +22944,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 190.0,
+        "output_tokens_per_second": 202.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -22866,12 +23022,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 65.0,
+        "output_tokens_per_second": 67.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -22983,12 +23139,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 61.0,
+        "output_tokens_per_second": 68.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-07T15:22:48Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -23022,12 +23178,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 85.0,
+        "output_tokens_per_second": 89.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -23139,12 +23295,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 116.0,
+        "output_tokens_per_second": 100.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -23178,12 +23334,12 @@
         "cache_write_per_million_usd": 2.5
       },
       "performance": {
-        "output_tokens_per_second": 100.0,
+        "output_tokens_per_second": 101.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -23217,12 +23373,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 94.0,
+        "output_tokens_per_second": 93.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-08T15:30:20Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -23334,12 +23490,12 @@
         "cache_write_per_million_usd": 6.25
       },
       "performance": {
-        "output_tokens_per_second": 54.0,
+        "output_tokens_per_second": 53.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -23373,12 +23529,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 148.0,
+        "output_tokens_per_second": 153.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -23412,12 +23568,12 @@
         "cache_write_per_million_usd": 2.5
       },
       "performance": {
-        "output_tokens_per_second": 67.0,
+        "output_tokens_per_second": 70.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -23451,12 +23607,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 92.0,
+        "output_tokens_per_second": 89.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -23490,12 +23646,12 @@
         "cache_write_per_million_usd": 12.5
       },
       "performance": {
-        "output_tokens_per_second": 57.0,
+        "output_tokens_per_second": 59.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -23529,12 +23685,12 @@
         "cache_write_per_million_usd": 3.0
       },
       "performance": {
-        "output_tokens_per_second": 123.0,
+        "output_tokens_per_second": 132.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -23568,12 +23724,12 @@
         "cache_write_per_million_usd": 2.5
       },
       "performance": {
-        "output_tokens_per_second": 93.0,
+        "output_tokens_per_second": 87.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-08T15:30:20Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -23724,12 +23880,12 @@
         "cache_write_per_million_usd": 12.5
       },
       "performance": {
-        "output_tokens_per_second": 54.0,
+        "output_tokens_per_second": 56.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -23841,12 +23997,12 @@
         "cache_write_per_million_usd": 2.5
       },
       "performance": {
-        "output_tokens_per_second": 95.0,
+        "output_tokens_per_second": 91.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-08T15:30:20Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -23997,12 +24153,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 79.0,
+        "output_tokens_per_second": 72.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -24153,12 +24309,12 @@
         "cache_write_per_million_usd": 2.5
       },
       "performance": {
-        "output_tokens_per_second": 77.0,
+        "output_tokens_per_second": 70.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -24192,12 +24348,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 119.0,
+        "output_tokens_per_second": 114.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -24309,12 +24465,12 @@
         "cache_write_per_million_usd": 2.5
       },
       "performance": {
-        "output_tokens_per_second": 50.0,
+        "output_tokens_per_second": 44.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -24667,12 +24823,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 54.0,
+        "output_tokens_per_second": 68.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -24706,12 +24862,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 45.0,
+        "output_tokens_per_second": 44.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-08T15:30:20Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -24745,12 +24901,12 @@
         "cache_write_per_million_usd": 1.25
       },
       "performance": {
-        "output_tokens_per_second": 84.0,
+        "output_tokens_per_second": 85.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-08T15:30:20Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -24862,12 +25018,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 177.0,
+        "output_tokens_per_second": 174.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -24979,12 +25135,12 @@
         "cache_write_per_million_usd": 2.5
       },
       "performance": {
-        "output_tokens_per_second": 58.0,
+        "output_tokens_per_second": 56.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -25096,12 +25252,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 42.0,
+        "output_tokens_per_second": 49.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -25174,12 +25330,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 95.0,
+        "output_tokens_per_second": 85.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-08T15:30:20Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -25330,12 +25486,12 @@
         "cache_write_per_million_usd": 0.25
       },
       "performance": {
-        "output_tokens_per_second": 116.0,
+        "output_tokens_per_second": 113.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -25408,12 +25564,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 208.0,
+        "output_tokens_per_second": 206.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -25720,12 +25876,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 137.0,
+        "output_tokens_per_second": 136.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -25759,12 +25915,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 44.0,
+        "output_tokens_per_second": 41.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -25798,12 +25954,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 198.0,
+        "output_tokens_per_second": 176.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -25915,12 +26071,12 @@
         "cache_write_per_million_usd": 0.13
       },
       "performance": {
-        "output_tokens_per_second": 157.0,
+        "output_tokens_per_second": 161.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -25993,12 +26149,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 28.0,
+        "output_tokens_per_second": 30.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -26032,12 +26188,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 66.0,
+        "output_tokens_per_second": 68.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -26188,12 +26344,12 @@
         "cache_write_per_million_usd": 1.25
       },
       "performance": {
-        "output_tokens_per_second": 85.0,
+        "output_tokens_per_second": 86.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -26227,12 +26383,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 41.0,
+        "output_tokens_per_second": 43.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-08T15:30:20Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -26266,12 +26422,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 73.0,
+        "output_tokens_per_second": 69.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -26305,12 +26461,12 @@
         "cache_write_per_million_usd": 2.5
       },
       "performance": {
-        "output_tokens_per_second": 128.0,
+        "output_tokens_per_second": 130.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -26422,12 +26578,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 65.0,
+        "output_tokens_per_second": 66.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-08T15:30:20Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -26461,12 +26617,12 @@
         "cache_write_per_million_usd": 2.5
       },
       "performance": {
-        "output_tokens_per_second": 59.0,
+        "output_tokens_per_second": 52.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -26773,12 +26929,51 @@
         "cache_write_per_million_usd": 4.0
       },
       "performance": {
-        "output_tokens_per_second": 89.0,
+        "output_tokens_per_second": 99.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
+      "source_kind": "official",
+      "data_origin": "aa_free_api"
+    },
+    {
+      "id": "b3d91450-e480-47c1-b1dc-89d7caf309eb",
+      "provider": "MiniMax",
+      "name": "MiniMax-M4 (High)",
+      "version": null,
+      "retired": false,
+      "indices": {
+        "intelligence": 40.0,
+        "coding": null,
+        "agentic": null,
+        "finance_accounting": 46.0,
+        "strategy_ops": 52.0,
+        "legal": 41.0,
+        "healthcare_medical": null,
+        "engineering": 43.0,
+        "economics": 43.0
+      },
+      "intelligence_cost_per_task_usd": 1.57,
+      "intelligence_cost_model_id": "b3d91450-e480-47c1-b1dc-89d7caf309eb",
+      "intelligence_cost_model_name": "MiniMax-M4 (High)",
+      "intelligence_cost_model_version": null,
+      "intelligence_cost_reasoning": "unknown",
+      "intelligence_cost_benchmark_version": "5",
+      "api_pricing": {
+        "input_per_million_usd": 0.8,
+        "output_per_million_usd": 3.1,
+        "cache_read_per_million_usd": null,
+        "cache_write_per_million_usd": null
+      },
+      "performance": {
+        "output_tokens_per_second": 79.0,
+        "time_to_first_token_ms": null
+      },
+      "benchmarks": [],
+      "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -26929,12 +27124,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 32.0,
+        "output_tokens_per_second": 31.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -27046,12 +27241,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 86.0,
+        "output_tokens_per_second": 87.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-08T15:30:20Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -27202,12 +27397,12 @@
         "cache_write_per_million_usd": 6.25
       },
       "performance": {
-        "output_tokens_per_second": 50.0,
+        "output_tokens_per_second": 51.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -27319,12 +27514,12 @@
         "cache_write_per_million_usd": 2.5
       },
       "performance": {
-        "output_tokens_per_second": 64.0,
+        "output_tokens_per_second": 66.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -27358,12 +27553,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 209.0,
+        "output_tokens_per_second": 195.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -27436,12 +27631,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 128.0,
+        "output_tokens_per_second": 124.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -27475,12 +27670,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 929.0,
+        "output_tokens_per_second": 899.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -27553,12 +27748,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 141.0,
+        "output_tokens_per_second": 152.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -27826,12 +28021,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 123.0,
+        "output_tokens_per_second": 122.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -27904,12 +28099,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 85.0,
+        "output_tokens_per_second": 76.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -27943,12 +28138,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 105.0,
+        "output_tokens_per_second": 87.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -27982,12 +28177,12 @@
         "cache_write_per_million_usd": 0.13
       },
       "performance": {
-        "output_tokens_per_second": 150.0,
+        "output_tokens_per_second": 151.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -28021,12 +28216,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 90.0,
+        "output_tokens_per_second": 84.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -28060,12 +28255,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 201.0,
+        "output_tokens_per_second": 197.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -28138,12 +28333,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 164.0,
+        "output_tokens_per_second": 161.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -28216,12 +28411,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 111.0,
+        "output_tokens_per_second": 96.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-08T15:30:20Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -28255,12 +28450,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 88.0,
+        "output_tokens_per_second": 80.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -28294,12 +28489,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 216.0,
+        "output_tokens_per_second": 217.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-08T15:30:20Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -28372,12 +28567,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 168.0,
+        "output_tokens_per_second": 166.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -28450,12 +28645,12 @@
         "cache_write_per_million_usd": 1.25
       },
       "performance": {
-        "output_tokens_per_second": 64.0,
+        "output_tokens_per_second": 67.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -28528,12 +28723,12 @@
         "cache_write_per_million_usd": 2.5
       },
       "performance": {
-        "output_tokens_per_second": 138.0,
+        "output_tokens_per_second": 132.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-08T15:30:20Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -28567,12 +28762,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 213.0,
+        "output_tokens_per_second": 273.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -28645,12 +28840,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 143.0,
+        "output_tokens_per_second": 135.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-08T15:30:20Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -28801,12 +28996,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 388.0,
+        "output_tokens_per_second": 369.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -28840,12 +29035,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 66.0,
+        "output_tokens_per_second": 60.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -28879,12 +29074,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 128.0,
+        "output_tokens_per_second": 126.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -28918,12 +29113,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 91.0,
+        "output_tokens_per_second": 64.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -29035,12 +29230,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 85.0,
+        "output_tokens_per_second": 86.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -29074,12 +29269,12 @@
         "cache_write_per_million_usd": 1.25
       },
       "performance": {
-        "output_tokens_per_second": 66.0,
+        "output_tokens_per_second": 68.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -29113,12 +29308,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 267.0,
+        "output_tokens_per_second": 263.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-08T15:30:20Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -29269,12 +29464,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 85.0,
+        "output_tokens_per_second": 89.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -29347,12 +29542,12 @@
         "cache_write_per_million_usd": 2.5
       },
       "performance": {
-        "output_tokens_per_second": 94.0,
+        "output_tokens_per_second": 91.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -29503,12 +29698,12 @@
         "cache_write_per_million_usd": 12.5
       },
       "performance": {
-        "output_tokens_per_second": 66.0,
+        "output_tokens_per_second": 65.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -29542,12 +29737,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 92.0,
+        "output_tokens_per_second": 93.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -29581,12 +29776,12 @@
         "cache_write_per_million_usd": 2.5
       },
       "performance": {
-        "output_tokens_per_second": 58.0,
+        "output_tokens_per_second": 55.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -29776,12 +29971,12 @@
         "cache_write_per_million_usd": 10.0
       },
       "performance": {
-        "output_tokens_per_second": 74.0,
+        "output_tokens_per_second": 75.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -29893,12 +30088,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 91.0,
+        "output_tokens_per_second": 85.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -30049,12 +30244,12 @@
         "cache_write_per_million_usd": 1.25
       },
       "performance": {
-        "output_tokens_per_second": 434.0,
+        "output_tokens_per_second": 433.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -30088,12 +30283,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 101.0,
+        "output_tokens_per_second": 107.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -30205,12 +30400,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 68.0,
+        "output_tokens_per_second": 74.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -30283,12 +30478,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 41.0,
+        "output_tokens_per_second": 40.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-08T15:30:20Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -30322,12 +30517,12 @@
         "cache_write_per_million_usd": 2.5
       },
       "performance": {
-        "output_tokens_per_second": 129.0,
+        "output_tokens_per_second": 114.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-08T15:30:20Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -30361,12 +30556,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 117.0,
+        "output_tokens_per_second": 102.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -30439,12 +30634,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 178.0,
+        "output_tokens_per_second": 186.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -30478,12 +30673,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 92.0,
+        "output_tokens_per_second": 77.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -30517,12 +30712,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 163.0,
+        "output_tokens_per_second": 160.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -30556,12 +30751,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 242.0,
+        "output_tokens_per_second": 248.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -30634,12 +30829,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 49.0,
+        "output_tokens_per_second": 44.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -30673,12 +30868,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 323.0,
+        "output_tokens_per_second": 342.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -30751,12 +30946,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 87.0,
+        "output_tokens_per_second": 91.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -30868,12 +31063,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 149.0,
+        "output_tokens_per_second": 151.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -30946,12 +31141,12 @@
         "cache_write_per_million_usd": 6.25
       },
       "performance": {
-        "output_tokens_per_second": 118.0,
+        "output_tokens_per_second": 121.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -31024,12 +31219,12 @@
         "cache_write_per_million_usd": 6.25
       },
       "performance": {
-        "output_tokens_per_second": 118.0,
+        "output_tokens_per_second": 116.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -31063,12 +31258,12 @@
         "cache_write_per_million_usd": 2.5
       },
       "performance": {
-        "output_tokens_per_second": 123.0,
+        "output_tokens_per_second": 119.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -31102,12 +31297,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 132.0,
+        "output_tokens_per_second": 118.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -31141,12 +31336,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 210.0,
+        "output_tokens_per_second": 213.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -31180,12 +31375,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 230.0,
+        "output_tokens_per_second": 239.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -31219,12 +31414,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 222.0,
+        "output_tokens_per_second": 241.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -31336,12 +31531,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 155.0,
+        "output_tokens_per_second": 153.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -31375,12 +31570,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 225.0,
+        "output_tokens_per_second": 229.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-08T15:30:20Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -31414,12 +31609,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 278.0,
+        "output_tokens_per_second": 374.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -31453,12 +31648,12 @@
         "cache_write_per_million_usd": 0.25
       },
       "performance": {
-        "output_tokens_per_second": 111.0,
+        "output_tokens_per_second": 107.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -31609,12 +31804,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 133.0,
+        "output_tokens_per_second": 114.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -31843,12 +32038,12 @@
         "cache_write_per_million_usd": 5.0
       },
       "performance": {
-        "output_tokens_per_second": 79.0,
+        "output_tokens_per_second": 81.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -31882,12 +32077,12 @@
         "cache_write_per_million_usd": 3.75
       },
       "performance": {
-        "output_tokens_per_second": 44.0,
+        "output_tokens_per_second": 45.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-08T15:30:20Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -32116,12 +32311,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 273.0,
+        "output_tokens_per_second": 286.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -32272,12 +32467,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 416.0,
+        "output_tokens_per_second": 424.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -32350,12 +32545,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 103.0,
+        "output_tokens_per_second": 116.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -32428,12 +32623,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 126.0,
+        "output_tokens_per_second": 101.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -32623,12 +32818,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 83.0,
+        "output_tokens_per_second": 73.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -32662,12 +32857,12 @@
         "cache_write_per_million_usd": 2.5
       },
       "performance": {
-        "output_tokens_per_second": 51.0,
+        "output_tokens_per_second": 46.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -32701,12 +32896,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 184.0,
+        "output_tokens_per_second": 185.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -32857,12 +33052,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 85.0,
+        "output_tokens_per_second": 73.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -32896,12 +33091,12 @@
         "cache_write_per_million_usd": 12.5
       },
       "performance": {
-        "output_tokens_per_second": 43.0,
+        "output_tokens_per_second": 45.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -32935,12 +33130,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 128.0,
+        "output_tokens_per_second": 120.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -33013,12 +33208,12 @@
         "cache_write_per_million_usd": 6.25
       },
       "performance": {
-        "output_tokens_per_second": 48.0,
+        "output_tokens_per_second": 49.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -33052,12 +33247,12 @@
         "cache_write_per_million_usd": 1.25
       },
       "performance": {
-        "output_tokens_per_second": 63.0,
+        "output_tokens_per_second": 70.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -33091,12 +33286,12 @@
         "cache_write_per_million_usd": 0.7
       },
       "performance": {
-        "output_tokens_per_second": 100.0,
+        "output_tokens_per_second": 96.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -33481,12 +33676,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 58.0,
+        "output_tokens_per_second": 56.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -33559,12 +33754,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 172.0,
+        "output_tokens_per_second": 169.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -33598,12 +33793,12 @@
         "cache_write_per_million_usd": 2.5
       },
       "performance": {
-        "output_tokens_per_second": 59.0,
+        "output_tokens_per_second": 61.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -33637,12 +33832,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 250.0,
+        "output_tokens_per_second": 243.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -33676,12 +33871,51 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 237.0,
+        "output_tokens_per_second": 243.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
+      "source_kind": "official",
+      "data_origin": "aa_free_api"
+    },
+    {
+      "id": "f0e05550-97c8-4e5f-ba99-9bc4ac45f77b",
+      "provider": "MiniMax",
+      "name": "MiniMax-M4 (Low)",
+      "version": null,
+      "retired": false,
+      "indices": {
+        "intelligence": 40.0,
+        "coding": null,
+        "agentic": null,
+        "finance_accounting": 43.0,
+        "strategy_ops": 49.0,
+        "legal": 38.0,
+        "healthcare_medical": null,
+        "engineering": 43.0,
+        "economics": 41.0
+      },
+      "intelligence_cost_per_task_usd": 1.32,
+      "intelligence_cost_model_id": "f0e05550-97c8-4e5f-ba99-9bc4ac45f77b",
+      "intelligence_cost_model_name": "MiniMax-M4 (Low)",
+      "intelligence_cost_model_version": null,
+      "intelligence_cost_reasoning": "unknown",
+      "intelligence_cost_benchmark_version": "5",
+      "api_pricing": {
+        "input_per_million_usd": 0.8,
+        "output_per_million_usd": 3.1,
+        "cache_read_per_million_usd": null,
+        "cache_write_per_million_usd": null
+      },
+      "performance": {
+        "output_tokens_per_second": 81.0,
+        "time_to_first_token_ms": null
+      },
+      "benchmarks": [],
+      "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -33715,12 +33949,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 223.0,
+        "output_tokens_per_second": 202.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-07T15:22:48Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -33754,12 +33988,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 63.0,
+        "output_tokens_per_second": 61.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -33793,12 +34027,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 171.0,
+        "output_tokens_per_second": 166.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -33871,12 +34105,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 111.0,
+        "output_tokens_per_second": 104.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -33988,12 +34222,12 @@
         "cache_write_per_million_usd": 5.0
       },
       "performance": {
-        "output_tokens_per_second": 77.0,
+        "output_tokens_per_second": 79.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -34027,12 +34261,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 122.0,
+        "output_tokens_per_second": 149.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -34183,12 +34417,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 342.0,
+        "output_tokens_per_second": 333.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -34222,12 +34456,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 173.0,
+        "output_tokens_per_second": 168.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -34339,12 +34573,12 @@
         "cache_write_per_million_usd": 0.75
       },
       "performance": {
-        "output_tokens_per_second": 114.0,
+        "output_tokens_per_second": 121.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -34417,12 +34651,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 128.0,
+        "output_tokens_per_second": 129.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-08T15:30:20Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -34495,12 +34729,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 68.0,
+        "output_tokens_per_second": 69.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -34534,12 +34768,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 54.0,
+        "output_tokens_per_second": 57.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -34729,12 +34963,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 105.0,
+        "output_tokens_per_second": 104.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -34846,12 +35080,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 172.0,
+        "output_tokens_per_second": 166.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -34924,12 +35158,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 71.0,
+        "output_tokens_per_second": 70.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-08T15:30:20Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -35002,12 +35236,12 @@
         "cache_write_per_million_usd": 10.0
       },
       "performance": {
-        "output_tokens_per_second": 74.0,
+        "output_tokens_per_second": 75.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -35119,12 +35353,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 87.0,
+        "output_tokens_per_second": 89.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -35158,12 +35392,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 164.0,
+        "output_tokens_per_second": 158.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -35197,12 +35431,12 @@
         "cache_write_per_million_usd": 10.0
       },
       "performance": {
-        "output_tokens_per_second": 34.0,
+        "output_tokens_per_second": 35.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-08T15:30:20Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -35275,12 +35509,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 89.0,
+        "output_tokens_per_second": 87.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -35314,12 +35548,12 @@
         "cache_write_per_million_usd": null
       },
       "performance": {
-        "output_tokens_per_second": 97.0,
+        "output_tokens_per_second": 111.0,
         "time_to_first_token_ms": null
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-09T17:56:05Z",
+      "source_updated_at": "2026-12-10T19:42:48Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },

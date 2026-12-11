@@ -1,20 +1,20 @@
 {
   "aa": {
-    "checked_at": "2026-12-10T19:42:48Z",
+    "checked_at": "2026-12-11T20:53:56Z",
     "configured": true,
-    "data_updated_at": "2026-12-10T19:42:48Z",
+    "data_updated_at": "2026-12-11T20:53:56Z",
     "endpoint": "https://artificialanalysis.ai/api/v2/language/models/free",
     "http_status": null,
     "last_error": null,
-    "last_successful_snapshot_at": "2026-12-10T19:42:48Z",
+    "last_successful_snapshot_at": "2026-12-11T20:53:56Z",
     "message": "Artificial Analysis 免費 API 資料已成功更新。",
     "methodology_warning": "Artificial Analysis API 指數版本為 5；方法目錄為 v4.3.2。請人工核對方法版本與指標映射；更新器不會自動改動方法目錄。",
-    "models_count": 791,
+    "models_count": 801,
     "stale_days": 0,
     "status": "ready"
   },
   "source_health": {
-    "checked_at": "2026-12-10T19:43:04Z",
+    "checked_at": "2026-12-11T20:54:09Z",
     "status": "warning",
     "summary": "有 46 個內容更新待核對；1 個來源目前無法自動讀取。",
     "unavailable": [
@@ -29,7 +29,7 @@
     "warnings": [
       {
         "label": "Artificial Analysis API Reference",
-        "message": "官方頁面內容已變更（fc2dd1ea4573 → f954a55a4dc6）；方案資料未自動覆寫，待來源核對。",
+        "message": "官方頁面內容已變更（fc2dd1ea4573 → 5a8a434165d9）；方案資料未自動覆寫，待來源核對。",
         "source_id": "aa-api-reference",
         "url": "https://artificialanalysis.ai/data-api/docs/reference"
       },
@@ -47,19 +47,19 @@
       },
       {
         "label": "Artificial Analysis Coding Agent Index v1.5 manual import",
-        "message": "官方頁面內容已變更（b653fdca74bd → 63a5388fca1c）；方案資料未自動覆寫，待來源核對。",
+        "message": "官方頁面內容已變更（b653fdca74bd → 65b492859921）；方案資料未自動覆寫，待來源核對。",
         "source_id": "aa-coding-agent-import-v1.5-2026-10-17",
         "url": "https://artificialanalysis.ai/agents/coding-agents/comparisons/claude-code-vs-codex"
       },
       {
         "label": "Artificial Analysis Coding Agents",
-        "message": "官方頁面內容已變更（fe9cacd138a3 → 8ecec3531eac）；方案資料未自動覆寫，待來源核對。",
+        "message": "官方頁面內容已變更（fe9cacd138a3 → eb3d3ca7e475）；方案資料未自動覆寫，待來源核對。",
         "source_id": "aa-coding-agents",
         "url": "https://artificialanalysis.ai/agents/coding-agents"
       },
       {
         "label": "Artificial Analysis Free Language Models API",
-        "message": "官方頁面內容已變更（a3df4c57b397 → 0c44f39cda6a）；方案資料未自動覆寫，待來源核對。",
+        "message": "官方頁面內容已變更（a3df4c57b397 → 40226d83473a）；方案資料未自動覆寫，待來源核對。",
         "source_id": "aa-free-api",
         "url": "https://artificialanalysis.ai/data-api/docs"
       },
@@ -71,7 +71,7 @@
       },
       {
         "label": "Artificial Analysis public comparison: GPT-6 Luna (High)",
-        "message": "官方頁面內容已變更（cf20b66f30e6 → 799e8cb16ae1）；方案資料未自動覆寫，待來源核對。",
+        "message": "官方頁面內容已變更（cf20b66f30e6 → d3a15349e3c9）；方案資料未自動覆寫，待來源核對。",
         "source_id": "aa-public-gpt-6-luna-high-comparison",
         "url": "https://artificialanalysis.ai/models/comparisons/gemini-4-argon-vs-gpt-6-luna-high"
       },
@@ -83,55 +83,55 @@
       },
       {
         "label": "ChatGPT Go plan",
-        "message": "官方頁面內容已變更（06f0e87ce00b → 628017e82450）；方案資料未自動覆寫，待來源核對。",
+        "message": "官方頁面內容已變更（06f0e87ce00b → 3088593960e7）；方案資料未自動覆寫，待來源核對。",
         "source_id": "openai-go",
         "url": "https://help.openai.com/en/articles/11989085-what-is-chatgpt-go"
       },
       {
         "label": "ChatGPT Plus plan",
-        "message": "官方頁面內容已變更（2086043629c3 → cbbed4b37bb1）；方案資料未自動覆寫，待來源核對。",
+        "message": "官方頁面內容已變更（2086043629c3 → 248e58b5cfe5）；方案資料未自動覆寫，待來源核對。",
         "source_id": "openai-plus",
         "url": "https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus"
       },
       {
         "label": "ChatGPT Work and Codex",
-        "message": "官方頁面內容已變更（6f625219cccc → 9f04399a7958）；方案資料未自動覆寫，待來源核對。",
+        "message": "官方頁面內容已變更（6f625219cccc → 65fce59cbe6e）；方案資料未自動覆寫，待來源核對。",
         "source_id": "openai-work",
         "url": "https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex"
       },
       {
         "label": "ChatGPT Work rollout on paid plans",
-        "message": "官方頁面內容已變更（29fb34879c6b → 5630ffd84cf5）；方案資料未自動覆寫，待來源核對。",
+        "message": "官方頁面內容已變更（29fb34879c6b → 65950c9734da）；方案資料未自動覆寫，待來源核對。",
         "source_id": "openai-work-rollout",
         "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
       },
       {
         "label": "ChatGPT agent mode availability and limits",
-        "message": "官方頁面內容已變更（4849d29ba376 → 9f04399a7958）；方案資料未自動覆寫，待來源核對。",
+        "message": "官方頁面內容已變更（4849d29ba376 → 65fce59cbe6e）；方案資料未自動覆寫，待來源核對。",
         "source_id": "openai-agent-mode",
         "url": "https://help.openai.com/en/articles/11752874-chatgpt-agent"
       },
       {
         "label": "ChatGPT current plan comparison",
-        "message": "官方頁面內容已變更（8d7f1ab0ad3f → 3d35972fe18c）；方案資料未自動覆寫，待來源核對。",
+        "message": "官方頁面內容已變更（8d7f1ab0ad3f → 40dc428faa8a）；方案資料未自動覆寫，待來源核對。",
         "source_id": "openai-current-pricing",
         "url": "https://chatgpt.com/pricing/?locale=en-US"
       },
       {
         "label": "Claude Code with a Claude plan",
-        "message": "官方頁面內容已變更（8c7c8ac987a2 → abbda044e8df）；方案資料未自動覆寫，待來源核對。",
+        "message": "官方頁面內容已變更（8c7c8ac987a2 → 97235eff8a07）；方案資料未自動覆寫，待來源核對。",
         "source_id": "anthropic-code",
         "url": "https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-or-max-plan"
       },
       {
         "label": "Claude Cowork transition and rollout",
-        "message": "官方頁面內容已變更（81d99d90b6a9 → ccc0f8d452fa）；方案資料未自動覆寫，待來源核對。",
+        "message": "官方頁面內容已變更（81d99d90b6a9 → c786f1a63901）；方案資料未自動覆寫，待來源核對。",
         "source_id": "anthropic-cowork",
         "url": "https://claude.com/blog/cowork-is-now-claude"
       },
       {
         "label": "Claude Pro billing",
-        "message": "官方頁面內容已變更（eaa9179b8a32 → 3e74b5a66c4b）；方案資料未自動覆寫，待來源核對。",
+        "message": "官方頁面內容已變更（eaa9179b8a32 → 82c335bd0004）；方案資料未自動覆寫，待來源核對。",
         "source_id": "anthropic-pro-cost",
         "url": "https://claude.com/pricing"
       },
@@ -143,19 +143,19 @@
       },
       {
         "label": "Codex usage with GPT-6 Astra and GPT-6 models",
-        "message": "官方頁面內容已變更（532292c65879 → 830d679c1908）；方案資料未自動覆寫，待來源核對。",
+        "message": "官方頁面內容已變更（532292c65879 → 36270c351783）；方案資料未自動覆寫，待來源核對。",
         "source_id": "openai-codex-usage",
         "url": "https://help.openai.com/en/articles/20001516-managing-usage-with-gpt-6-astra-in-work-and-codex"
       },
       {
         "label": "Deep research in ChatGPT",
-        "message": "官方頁面內容已變更（c022726fa30c → 9bf67caf6255）；方案資料未自動覆寫，待來源核對。",
+        "message": "官方頁面內容已變更（c022726fa30c → 78b8725beada）；方案資料未自動覆寫，待來源核對。",
         "source_id": "openai-deep-research",
         "url": "https://help.openai.com/en/articles/10500283-deep-research-in-chatgpt"
       },
       {
         "label": "Flexible usage credits for ChatGPT personal plans",
-        "message": "官方頁面內容已變更（9c7c7f1f4ebf → c4a638bdbdd5）；方案資料未自動覆寫，待來源核對。",
+        "message": "官方頁面內容已變更（9c7c7f1f4ebf → 9d7421a25385）；方案資料未自動覆寫，待來源核對。",
         "source_id": "openai-flexible-usage",
         "url": "https://help.openai.com/en/articles/12642688"
       },
@@ -203,7 +203,7 @@
       },
       {
         "label": "Google AI subscriptions (current US pricing and model access)",
-        "message": "官方頁面內容已變更（7533f96d483f → 0cb5a8bbac87）；方案資料未自動覆寫，待來源核對。",
+        "message": "官方頁面內容已變更（7533f96d483f → c6892cb0b67c）；方案資料未自動覆寫，待來源核對。",
         "source_id": "google-ai-plus-current",
         "url": "https://gemini.google/subscriptions/?currencyCode=USD"
       },
@@ -221,19 +221,19 @@
       },
       {
         "label": "Grok Bot plan availability",
-        "message": "官方頁面內容已變更（857ee879abd2 → eec10847304b）；方案資料未自動覆寫，待來源核對。",
+        "message": "官方頁面內容已變更（857ee879abd2 → a7150320cc58）；方案資料未自動覆寫，待來源核對。",
         "source_id": "xai-grok-bot",
         "url": "https://docs.x.ai/x-subscription/grok-bot"
       },
       {
         "label": "Grok Build CLI announcement",
-        "message": "官方頁面內容已變更（53e5487afab6 → 3e11b1555102）；方案資料未自動覆寫，待來源核對。",
+        "message": "官方頁面內容已變更（53e5487afab6 → 966ed9686f30）；方案資料未自動覆寫，待來源核對。",
         "source_id": "xai-build",
         "url": "https://x.ai/news/grok-build-cli"
       },
       {
         "label": "Grok Build web and mobile availability",
-        "message": "官方頁面內容已變更（c4f3e76bb9b1 → 55e1bf971236）；方案資料未自動覆寫，待來源核對。",
+        "message": "官方頁面內容已變更（c4f3e76bb9b1 → b5c08da029e3）；方案資料未自動覆寫，待來源核對。",
         "source_id": "xai-build-all",
         "url": "https://x.ai/news/grok-build-for-everyone"
       },
@@ -245,7 +245,7 @@
       },
       {
         "label": "Grok overview and usage",
-        "message": "官方頁面內容已變更（678e8ba22b1a → dc5357129951）；方案資料未自動覆寫，待來源核對。",
+        "message": "官方頁面內容已變更（678e8ba22b1a → 0268f38c5763）；方案資料未自動覆寫，待來源核對。",
         "source_id": "xai-grok",
         "url": "https://docs.x.ai/grok/overview"
       },
@@ -275,25 +275,25 @@
       },
       {
         "label": "Models in ChatGPT",
-        "message": "官方頁面內容已變更（4811345c4ed0 → bb2e4226aefb）；方案資料未自動覆寫，待來源核對。",
+        "message": "官方頁面內容已變更（4811345c4ed0 → 91e2e4bed427）；方案資料未自動覆寫，待來源核對。",
         "source_id": "openai-models",
         "url": "https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt"
       },
       {
         "label": "Use Research on Claude",
-        "message": "官方頁面內容已變更（baf36722033d → ec8c8d13990b）；方案資料未自動覆寫，待來源核對。",
+        "message": "官方頁面內容已變更（baf36722033d → bc452221a9a1）；方案資料未自動覆寫，待來源核對。",
         "source_id": "anthropic-research",
         "url": "https://support.claude.com/en/articles/11088861-use-research-on-claude"
       },
       {
         "label": "Using Codex with a ChatGPT plan",
-        "message": "官方頁面內容已變更（b7b415a90cd3 → 6c35c3326d29）；方案資料未自動覆寫，待來源核對。",
+        "message": "官方頁面內容已變更（b7b415a90cd3 → a5f7bbef8849）；方案資料未自動覆寫，待來源核對。",
         "source_id": "openai-codex",
         "url": "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan"
       },
       {
         "label": "xAI X Subscription plans and pricing",
-        "message": "官方頁面內容已變更（4aa2c146ca62 → 22a3adda3bee）；方案資料未自動覆寫，待來源核對。",
+        "message": "官方頁面內容已變更（4aa2c146ca62 → eb7b86e78d14）；方案資料未自動覆寫，待來源核對。",
         "source_id": "xai-pricing-web",
         "url": "https://x.ai/pricing"
       },

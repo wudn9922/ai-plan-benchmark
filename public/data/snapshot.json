@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "region": "US",
   "currency": "USD",
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "index_versions": {
     "intelligence_api": "5",
     "intelligence_methodology": "v4.3.2",
@@ -12152,7 +12152,7 @@
     },
     {
       "id": "3b5ba264-ad25-429b-a460-4d8698205f0d",
-      "provider": "Nex AGI",
+      "provider": "Shanghai Innovation Institute",
       "name": "Nex-N2-Pro (Based on Qwen3.5-397B-A17B)",
       "version": null,
       "retired": false,
@@ -12185,7 +12185,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-10-29T10:54:10Z",
+      "source_updated_at": "2026-12-13T19:06:10Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -12386,7 +12386,7 @@
     },
     {
       "id": "3ce3af31-cf8d-4d1e-ab9a-d15ea6d354fc",
-      "provider": "MOSS AI",
+      "provider": "Shanghai Innovation Institute",
       "name": "Nex N3-Flash-Preview (max)",
       "version": null,
       "retired": false,
@@ -12419,7 +12419,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-12T19:40:10Z",
+      "source_updated_at": "2026-12-13T19:06:10Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },

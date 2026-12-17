@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "region": "US",
   "currency": "USD",
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "index_versions": {
     "intelligence_api": "5",
     "intelligence_methodology": "v4.3.2",
@@ -4781,7 +4781,7 @@
   "models": [
     {
       "id": "0081ab31-d10a-44a0-a10d-eee5533fec65",
-      "provider": "Z AI",
+      "provider": "Z.ai",
       "name": "GLM-4.5V (Non-reasoning)",
       "version": null,
       "retired": false,
@@ -4814,7 +4814,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-01T22:39:28Z",
+      "source_updated_at": "2026-12-17T10:58:10Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -7550,7 +7550,7 @@
     },
     {
       "id": "149096f3-57b7-4413-80c2-a2c010a2995a",
-      "provider": "Z AI",
+      "provider": "Z.ai",
       "name": "GLM-5-Turbo",
       "version": null,
       "retired": false,
@@ -7583,7 +7583,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-10-28T10:35:27Z",
+      "source_updated_at": "2026-12-17T10:58:10Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -8018,7 +8018,7 @@
     },
     {
       "id": "19496b81-9f41-4214-a77a-1df803b3c5ae",
-      "provider": "Z AI",
+      "provider": "Z.ai",
       "name": "GLM-5.3-Flash (Max)",
       "version": null,
       "retired": false,
@@ -8051,7 +8051,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-11T20:53:56Z",
+      "source_updated_at": "2026-12-17T10:58:10Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -8369,7 +8369,7 @@
     },
     {
       "id": "1cf439b8-0cfd-47b2-9de2-9a2157e6762b",
-      "provider": "Z AI",
+      "provider": "Z.ai",
       "name": "GLM-4.5 (Reasoning)",
       "version": null,
       "retired": false,
@@ -8402,7 +8402,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-10-28T10:35:27Z",
+      "source_updated_at": "2026-12-17T10:58:10Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -9383,7 +9383,7 @@
     },
     {
       "id": "248deb0d-426c-4fa9-86fa-bc60aa9c3719",
-      "provider": "Z AI",
+      "provider": "Z.ai",
       "name": "GLM 5V Turbo (Reasoning)",
       "version": null,
       "retired": false,
@@ -9416,7 +9416,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-10-28T10:35:27Z",
+      "source_updated_at": "2026-12-17T10:58:10Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -10163,7 +10163,7 @@
     },
     {
       "id": "2a3c5c25-033f-441e-aa6b-6c0b6154b3f7",
-      "provider": "Z AI",
+      "provider": "Z.ai",
       "name": "GLM-5.4 (Low)",
       "version": null,
       "retired": false,
@@ -10196,7 +10196,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-11T20:53:56Z",
+      "source_updated_at": "2026-12-17T10:58:10Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -10475,7 +10475,7 @@
     },
     {
       "id": "2c4394a2-b443-470a-908e-5c4a271b780c",
-      "provider": "Z AI",
+      "provider": "Z.ai",
       "name": "GLM-4.7-Flash (Reasoning)",
       "version": null,
       "retired": false,
@@ -10508,7 +10508,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-11T20:53:56Z",
+      "source_updated_at": "2026-12-17T10:58:10Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -11138,7 +11138,7 @@
     },
     {
       "id": "3068def4-7270-4c06-a320-6f6a5623d564",
-      "provider": "Z AI",
+      "provider": "Z.ai",
       "name": "GLM-4.5V (Reasoning)",
       "version": null,
       "retired": false,
@@ -11171,7 +11171,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-01T22:39:28Z",
+      "source_updated_at": "2026-12-17T10:58:10Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -12893,7 +12893,7 @@
     },
     {
       "id": "40663ad2-b218-471e-bdd4-a1e0c2360e2b",
-      "provider": "Z AI",
+      "provider": "Z.ai",
       "name": "GLM-5 (Reasoning)",
       "version": null,
       "retired": false,
@@ -12926,7 +12926,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-11T20:53:56Z",
+      "source_updated_at": "2026-12-17T10:58:10Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -13205,7 +13205,7 @@
     },
     {
       "id": "43098bd0-77ca-408b-b698-9d60b1d1c3b8",
-      "provider": "Z AI",
+      "provider": "Z.ai",
       "name": "GLM-4.6V (Non-reasoning)",
       "version": null,
       "retired": false,
@@ -13238,7 +13238,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-11-30T15:28:17Z",
+      "source_updated_at": "2026-12-17T10:58:10Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -16074,8 +16074,8 @@
       "intelligence_cost_reasoning": "unknown",
       "intelligence_cost_benchmark_version": "5",
       "api_pricing": {
-        "input_per_million_usd": 0.4,
-        "output_per_million_usd": 2.0,
+        "input_per_million_usd": null,
+        "output_per_million_usd": null,
         "cache_read_per_million_usd": null,
         "cache_write_per_million_usd": null
       },
@@ -16085,7 +16085,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-11T20:53:56Z",
+      "source_updated_at": "2026-12-17T10:58:10Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -16169,7 +16169,7 @@
     },
     {
       "id": "5aa1c578-af76-4b91-8699-cdd43582b3af",
-      "provider": "Z AI",
+      "provider": "Z.ai",
       "name": "GLM-5.1 (Reasoning)",
       "version": null,
       "retired": false,
@@ -16202,7 +16202,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-11T20:53:56Z",
+      "source_updated_at": "2026-12-17T10:58:10Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -16598,7 +16598,7 @@
     },
     {
       "id": "5d303dc9-c027-401f-9803-4e9aa3331007",
-      "provider": "Z AI",
+      "provider": "Z.ai",
       "name": "GLM-4.5-Air",
       "version": null,
       "retired": false,
@@ -16631,7 +16631,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-11T20:53:56Z",
+      "source_updated_at": "2026-12-17T10:58:10Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -18119,7 +18119,7 @@
     },
     {
       "id": "6a5d56e1-bb68-4205-8d9b-26b97888bc84",
-      "provider": "Z AI",
+      "provider": "Z.ai",
       "name": "GLM-4.6 (Reasoning)",
       "version": null,
       "retired": false,
@@ -18152,7 +18152,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-11T20:53:56Z",
+      "source_updated_at": "2026-12-17T10:58:10Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -18860,7 +18860,7 @@
     },
     {
       "id": "6fc35842-0165-44cf-8570-c484a92b3d8c",
-      "provider": "Z AI",
+      "provider": "Z.ai",
       "name": "GLM-4.7 (Reasoning)",
       "version": null,
       "retired": false,
@@ -18893,7 +18893,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-11T20:53:56Z",
+      "source_updated_at": "2026-12-17T10:58:10Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -21133,7 +21133,7 @@
         "finance_accounting": 45.0,
         "strategy_ops": 53.0,
         "legal": 40.0,
-        "healthcare_medical": null,
+        "healthcare_medical": 44.0,
         "engineering": 45.0,
         "economics": 43.0
       },
@@ -21155,7 +21155,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-16T00:23:04Z",
+      "source_updated_at": "2026-12-17T10:58:10Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -21278,7 +21278,7 @@
     },
     {
       "id": "81b6ddfc-111e-4422-bd44-42ee6165b699",
-      "provider": "Z AI",
+      "provider": "Z.ai",
       "name": "GLM-4.7 (Non-reasoning)",
       "version": null,
       "retired": false,
@@ -21311,7 +21311,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-11T20:53:56Z",
+      "source_updated_at": "2026-12-17T10:58:10Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -23384,7 +23384,7 @@
     },
     {
       "id": "92f245a7-43b4-4ffd-8bfb-866746bf824d",
-      "provider": "Z AI",
+      "provider": "Z.ai",
       "name": "GLM-5.1 (Non-reasoning)",
       "version": null,
       "retired": false,
@@ -23417,7 +23417,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-11T20:53:56Z",
+      "source_updated_at": "2026-12-17T10:58:10Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -23501,7 +23501,7 @@
     },
     {
       "id": "946e7aab-db1c-4c3f-b0b3-7720d0cff187",
-      "provider": "Z AI",
+      "provider": "Z.ai",
       "name": "GLM-4.6 (Non-reasoning)",
       "version": null,
       "retired": false,
@@ -23534,7 +23534,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-11T20:53:56Z",
+      "source_updated_at": "2026-12-17T10:58:10Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -29475,7 +29475,7 @@
     },
     {
       "id": "c8673741-5e1a-46a1-9e4f-710a5c920982",
-      "provider": "Z AI",
+      "provider": "Z.ai",
       "name": "GLM-4.7-Flash (Non-reasoning)",
       "version": null,
       "retired": false,
@@ -29508,7 +29508,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-11T20:53:56Z",
+      "source_updated_at": "2026-12-17T10:58:10Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -29826,7 +29826,7 @@
     },
     {
       "id": "cc1e488b-8ba4-464d-875d-690166b15ad3",
-      "provider": "Z AI",
+      "provider": "Z.ai",
       "name": "GLM-5.3 (Low)",
       "version": null,
       "retired": false,
@@ -29859,7 +29859,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-11T20:53:56Z",
+      "source_updated_at": "2026-12-17T10:58:10Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -30099,7 +30099,7 @@
     },
     {
       "id": "cd684ea4-b475-4269-b001-d469d06d8a7a",
-      "provider": "Z AI",
+      "provider": "Z.ai",
       "name": "GLM-5.3 (Max)",
       "version": null,
       "retired": false,
@@ -30132,7 +30132,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-11T20:53:56Z",
+      "source_updated_at": "2026-12-17T10:58:10Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -30433,7 +30433,7 @@
       "intelligence_cost_reasoning": "unknown",
       "intelligence_cost_benchmark_version": "5",
       "api_pricing": {
-        "input_per_million_usd": 0.17,
+        "input_per_million_usd": 0.15,
         "output_per_million_usd": 0.4,
         "cache_read_per_million_usd": null,
         "cache_write_per_million_usd": null
@@ -30444,7 +30444,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-11T20:53:56Z",
+      "source_updated_at": "2026-12-17T10:58:10Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -30684,7 +30684,7 @@
     },
     {
       "id": "d2d7dd95-770f-4cb0-9bbc-d275ac19c265",
-      "provider": "Z AI",
+      "provider": "Z.ai",
       "name": "GLM-4.6V (Reasoning)",
       "version": null,
       "retired": false,
@@ -30717,7 +30717,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-11-30T15:28:17Z",
+      "source_updated_at": "2026-12-17T10:58:10Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -33297,7 +33297,7 @@
     },
     {
       "id": "e8aa417f-18fe-46b0-ba62-ef99785a9585",
-      "provider": "Z AI",
+      "provider": "Z.ai",
       "name": "GLM-5.2 (Non-reasoning)",
       "version": null,
       "retired": false,
@@ -33330,7 +33330,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-11T20:53:56Z",
+      "source_updated_at": "2026-12-17T10:58:10Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -34428,7 +34428,7 @@
     },
     {
       "id": "f164b41f-44c5-4675-bca3-fea1db4bd9ae",
-      "provider": "Z AI",
+      "provider": "Z.ai",
       "name": "GLM-5 (Non-reasoning)",
       "version": null,
       "retired": false,
@@ -34461,7 +34461,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-11T20:53:56Z",
+      "source_updated_at": "2026-12-17T10:58:10Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -34545,7 +34545,7 @@
     },
     {
       "id": "f2d8aa5d-0fc3-4596-815b-ee51d22b633b",
-      "provider": "Z AI",
+      "provider": "Z.ai",
       "name": "GLM-5.4 (High)",
       "version": null,
       "retired": false,
@@ -34578,7 +34578,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-11T20:53:56Z",
+      "source_updated_at": "2026-12-17T10:58:10Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -35169,7 +35169,7 @@
     },
     {
       "id": "f7a4ea75-e548-4069-80d4-9be8bc7c009b",
-      "provider": "Z AI",
+      "provider": "Z.ai",
       "name": "GLM-5.2 (Max)",
       "version": null,
       "retired": false,
@@ -35202,7 +35202,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-11T20:53:56Z",
+      "source_updated_at": "2026-12-17T10:58:10Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -35403,7 +35403,7 @@
     },
     {
       "id": "fb2872e1-cd16-4f4d-8ef1-fcd7682ec0b5",
-      "provider": "Z AI",
+      "provider": "Z.ai",
       "name": "GLM-5.4 (Max)",
       "version": null,
       "retired": false,
@@ -35436,7 +35436,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-11T20:53:56Z",
+      "source_updated_at": "2026-12-17T10:58:10Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },

@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "region": "US",
   "currency": "USD",
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "index_versions": {
     "intelligence_api": "5",
     "intelligence_methodology": "v4.3.2",
@@ -10357,6 +10357,45 @@
       "data_origin": "aa_free_api"
     },
     {
+      "id": "2b290c78-dce3-433a-b75b-567399a84909",
+      "provider": "Kimi",
+      "name": "Kimi K3.1 Pro (High)",
+      "version": null,
+      "retired": false,
+      "indices": {
+        "intelligence": null,
+        "coding": null,
+        "agentic": null,
+        "finance_accounting": null,
+        "strategy_ops": null,
+        "legal": null,
+        "healthcare_medical": null,
+        "engineering": null,
+        "economics": null
+      },
+      "intelligence_cost_per_task_usd": null,
+      "intelligence_cost_model_id": "2b290c78-dce3-433a-b75b-567399a84909",
+      "intelligence_cost_model_name": "Kimi K3.1 Pro (High)",
+      "intelligence_cost_model_version": null,
+      "intelligence_cost_reasoning": "unknown",
+      "intelligence_cost_benchmark_version": "5",
+      "api_pricing": {
+        "input_per_million_usd": 2.0,
+        "output_per_million_usd": 10.0,
+        "cache_read_per_million_usd": null,
+        "cache_write_per_million_usd": null
+      },
+      "performance": {
+        "output_tokens_per_second": null,
+        "time_to_first_token_ms": null
+      },
+      "benchmarks": [],
+      "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
+      "source_updated_at": "2026-12-18T10:34:19Z",
+      "source_kind": "official",
+      "data_origin": "aa_free_api"
+    },
+    {
       "id": "2ba1a8f6-e052-4a33-b178-4db1e86157e4",
       "provider": "Google",
       "name": "Gemini 4 Neon (Medium)",
@@ -13711,6 +13750,45 @@
       "data_origin": "aa_free_api"
     },
     {
+      "id": "44cb7922-27b5-4333-b054-108e6178a519",
+      "provider": "Mistral",
+      "name": "Mistral 5 Flash (Max)",
+      "version": null,
+      "retired": false,
+      "indices": {
+        "intelligence": 40.0,
+        "coding": null,
+        "agentic": null,
+        "finance_accounting": 48.0,
+        "strategy_ops": 55.0,
+        "legal": 44.0,
+        "healthcare_medical": 46.0,
+        "engineering": 45.0,
+        "economics": 45.0
+      },
+      "intelligence_cost_per_task_usd": 0.83,
+      "intelligence_cost_model_id": "44cb7922-27b5-4333-b054-108e6178a519",
+      "intelligence_cost_model_name": "Mistral 5 Flash (Max)",
+      "intelligence_cost_model_version": null,
+      "intelligence_cost_reasoning": "unknown",
+      "intelligence_cost_benchmark_version": "5",
+      "api_pricing": {
+        "input_per_million_usd": 0.21,
+        "output_per_million_usd": 0.6,
+        "cache_read_per_million_usd": null,
+        "cache_write_per_million_usd": null
+      },
+      "performance": {
+        "output_tokens_per_second": null,
+        "time_to_first_token_ms": null
+      },
+      "benchmarks": [],
+      "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
+      "source_updated_at": "2026-12-18T10:34:19Z",
+      "source_kind": "official",
+      "data_origin": "aa_free_api"
+    },
+    {
       "id": "44db6283-aa82-4799-af4a-679fe0530845",
       "provider": "Upstage",
       "name": "Solar Pro 2 (Non-reasoning)",
@@ -14760,6 +14838,45 @@
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
       "source_updated_at": "2026-10-29T10:54:10Z",
+      "source_kind": "official",
+      "data_origin": "aa_free_api"
+    },
+    {
+      "id": "50945556-858a-4154-83e5-8a9d0a211eae",
+      "provider": "Mistral",
+      "name": "Mistral 5 Nano (Max)",
+      "version": null,
+      "retired": false,
+      "indices": {
+        "intelligence": 36.0,
+        "coding": null,
+        "agentic": null,
+        "finance_accounting": 46.0,
+        "strategy_ops": 51.0,
+        "legal": 39.0,
+        "healthcare_medical": null,
+        "engineering": 41.0,
+        "economics": 43.0
+      },
+      "intelligence_cost_per_task_usd": 0.48,
+      "intelligence_cost_model_id": "50945556-858a-4154-83e5-8a9d0a211eae",
+      "intelligence_cost_model_name": "Mistral 5 Nano (Max)",
+      "intelligence_cost_model_version": null,
+      "intelligence_cost_reasoning": "unknown",
+      "intelligence_cost_benchmark_version": "5",
+      "api_pricing": {
+        "input_per_million_usd": 0.1,
+        "output_per_million_usd": 0.3,
+        "cache_read_per_million_usd": null,
+        "cache_write_per_million_usd": null
+      },
+      "performance": {
+        "output_tokens_per_second": null,
+        "time_to_first_token_ms": null
+      },
+      "benchmarks": [],
+      "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
+      "source_updated_at": "2026-12-18T10:34:19Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -21819,6 +21936,45 @@
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
       "source_updated_at": "2026-12-03T03:50:01Z",
+      "source_kind": "official",
+      "data_origin": "aa_free_api"
+    },
+    {
+      "id": "86143cec-92ed-42dc-98ab-222062133229",
+      "provider": "Thinking Machines",
+      "name": "Inkling Interaction",
+      "version": null,
+      "retired": false,
+      "indices": {
+        "intelligence": null,
+        "coding": null,
+        "agentic": null,
+        "finance_accounting": null,
+        "strategy_ops": null,
+        "legal": null,
+        "healthcare_medical": null,
+        "engineering": null,
+        "economics": null
+      },
+      "intelligence_cost_per_task_usd": null,
+      "intelligence_cost_model_id": "86143cec-92ed-42dc-98ab-222062133229",
+      "intelligence_cost_model_name": "Inkling Interaction",
+      "intelligence_cost_model_version": null,
+      "intelligence_cost_reasoning": "unknown",
+      "intelligence_cost_benchmark_version": "5",
+      "api_pricing": {
+        "input_per_million_usd": null,
+        "output_per_million_usd": null,
+        "cache_read_per_million_usd": null,
+        "cache_write_per_million_usd": null
+      },
+      "performance": {
+        "output_tokens_per_second": null,
+        "time_to_first_token_ms": null
+      },
+      "benchmarks": [],
+      "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
+      "source_updated_at": "2026-12-18T10:34:19Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -33292,6 +33448,45 @@
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
       "source_updated_at": "2026-12-11T20:53:56Z",
+      "source_kind": "official",
+      "data_origin": "aa_free_api"
+    },
+    {
+      "id": "e7a54873-24ad-4b27-b49e-b8f3c6a4d7b0",
+      "provider": "DeepSeek",
+      "name": "DeepSeek V4.1 Flash 1214 (High)",
+      "version": null,
+      "retired": false,
+      "indices": {
+        "intelligence": 39.0,
+        "coding": null,
+        "agentic": null,
+        "finance_accounting": 45.0,
+        "strategy_ops": 53.0,
+        "legal": 40.0,
+        "healthcare_medical": null,
+        "engineering": 43.0,
+        "economics": 42.0
+      },
+      "intelligence_cost_per_task_usd": null,
+      "intelligence_cost_model_id": "e7a54873-24ad-4b27-b49e-b8f3c6a4d7b0",
+      "intelligence_cost_model_name": "DeepSeek V4.1 Flash 1214 (High)",
+      "intelligence_cost_model_version": null,
+      "intelligence_cost_reasoning": "unknown",
+      "intelligence_cost_benchmark_version": "5",
+      "api_pricing": {
+        "input_per_million_usd": null,
+        "output_per_million_usd": null,
+        "cache_read_per_million_usd": null,
+        "cache_write_per_million_usd": null
+      },
+      "performance": {
+        "output_tokens_per_second": null,
+        "time_to_first_token_ms": null
+      },
+      "benchmarks": [],
+      "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
+      "source_updated_at": "2026-12-18T10:34:19Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },

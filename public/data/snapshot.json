@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "region": "US",
   "currency": "USD",
-  "as_of": "2026-12-19",
+  "as_of": "2026-12-21",
   "index_versions": {
     "intelligence_api": "5.1",
     "intelligence_methodology": "v4.3.2",
@@ -14936,7 +14936,7 @@
         "engineering": 38.0,
         "economics": 46.0
       },
-      "intelligence_cost_per_task_usd": 0.56,
+      "intelligence_cost_per_task_usd": 0.58,
       "intelligence_cost_model_id": "50945556-858a-4154-83e5-8a9d0a211eae",
       "intelligence_cost_model_name": "Mistral 5 Nano (Max)",
       "intelligence_cost_model_version": null,
@@ -14954,7 +14954,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_updated_at": "2026-12-21T11:49:45Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },

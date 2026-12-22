@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "region": "US",
   "currency": "USD",
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "index_versions": {
     "intelligence_api": "5.1",
     "intelligence_methodology": "v4.3.2",
@@ -4975,6 +4975,45 @@
       "data_origin": "aa_free_api"
     },
     {
+      "id": "0149249d-beff-42ff-86b7-0282a10d3560",
+      "provider": "Meta",
+      "name": "Muse Ember 1.1 (High)",
+      "version": null,
+      "retired": false,
+      "indices": {
+        "intelligence": 34.0,
+        "coding": null,
+        "agentic": null,
+        "finance_accounting": 44.0,
+        "strategy_ops": 45.0,
+        "legal": 39.0,
+        "healthcare_medical": null,
+        "engineering": 39.0,
+        "economics": 44.0
+      },
+      "intelligence_cost_per_task_usd": 0.063,
+      "intelligence_cost_model_id": "0149249d-beff-42ff-86b7-0282a10d3560",
+      "intelligence_cost_model_name": "Muse Ember 1.1 (High)",
+      "intelligence_cost_model_version": null,
+      "intelligence_cost_reasoning": "unknown",
+      "intelligence_cost_benchmark_version": "5.1",
+      "api_pricing": {
+        "input_per_million_usd": 0.07,
+        "output_per_million_usd": 0.35,
+        "cache_read_per_million_usd": null,
+        "cache_write_per_million_usd": null
+      },
+      "performance": {
+        "output_tokens_per_second": null,
+        "time_to_first_token_ms": null
+      },
+      "benchmarks": [],
+      "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
+      "source_updated_at": "2026-12-22T11:37:45Z",
+      "source_kind": "official",
+      "data_origin": "aa_free_api"
+    },
+    {
       "id": "016154a8-f4e4-4ba2-a4ac-58f4ec7bfb8a",
       "provider": "MiniMax",
       "name": "MiniMax-M4 (Max)",
@@ -7744,6 +7783,45 @@
       "data_origin": "aa_free_api"
     },
     {
+      "id": "16a28c51-9618-4dda-9924-da1c3a9aa219",
+      "provider": "Anthropic",
+      "name": "Claude Sonnet 5.6 (Low, Default Fallback)",
+      "version": null,
+      "retired": false,
+      "indices": {
+        "intelligence": 46.0,
+        "coding": null,
+        "agentic": null,
+        "finance_accounting": 58.0,
+        "strategy_ops": 60.0,
+        "legal": 56.0,
+        "healthcare_medical": null,
+        "engineering": 51.0,
+        "economics": 55.0
+      },
+      "intelligence_cost_per_task_usd": 0.56,
+      "intelligence_cost_model_id": "16a28c51-9618-4dda-9924-da1c3a9aa219",
+      "intelligence_cost_model_name": "Claude Sonnet 5.6 (Low, Default Fallback)",
+      "intelligence_cost_model_version": null,
+      "intelligence_cost_reasoning": "unknown",
+      "intelligence_cost_benchmark_version": "5.1",
+      "api_pricing": {
+        "input_per_million_usd": 2.0,
+        "output_per_million_usd": 10.0,
+        "cache_read_per_million_usd": null,
+        "cache_write_per_million_usd": 2.5
+      },
+      "performance": {
+        "output_tokens_per_second": null,
+        "time_to_first_token_ms": null
+      },
+      "benchmarks": [],
+      "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
+      "source_updated_at": "2026-12-22T11:37:45Z",
+      "source_kind": "official",
+      "data_origin": "aa_free_api"
+    },
+    {
       "id": "16c5b637-8bce-4252-81f2-1b87a36a4e4c",
       "provider": "OpenAI",
       "name": "o3",
@@ -8559,6 +8637,45 @@
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
       "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_kind": "official",
+      "data_origin": "aa_free_api"
+    },
+    {
+      "id": "1eb28e69-c8b9-46bb-b40e-0faf2b8c8ed9",
+      "provider": "Anthropic",
+      "name": "Claude Opus 5.6 (Medium, Default Fallback)",
+      "version": null,
+      "retired": false,
+      "indices": {
+        "intelligence": 59.0,
+        "coding": null,
+        "agentic": null,
+        "finance_accounting": 66.0,
+        "strategy_ops": 68.0,
+        "legal": 66.0,
+        "healthcare_medical": null,
+        "engineering": 64.0,
+        "economics": 65.0
+      },
+      "intelligence_cost_per_task_usd": 1.62,
+      "intelligence_cost_model_id": "1eb28e69-c8b9-46bb-b40e-0faf2b8c8ed9",
+      "intelligence_cost_model_name": "Claude Opus 5.6 (Medium, Default Fallback)",
+      "intelligence_cost_model_version": null,
+      "intelligence_cost_reasoning": "unknown",
+      "intelligence_cost_benchmark_version": "5.1",
+      "api_pricing": {
+        "input_per_million_usd": 4.0,
+        "output_per_million_usd": 20.0,
+        "cache_read_per_million_usd": null,
+        "cache_write_per_million_usd": 5.0
+      },
+      "performance": {
+        "output_tokens_per_second": null,
+        "time_to_first_token_ms": null
+      },
+      "benchmarks": [],
+      "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
+      "source_updated_at": "2026-12-22T11:37:45Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -11527,6 +11644,45 @@
       "data_origin": "aa_free_api"
     },
     {
+      "id": "33fa44c1-6be4-4eb6-9543-bca3a6f6a132",
+      "provider": "Anthropic",
+      "name": "Claude Sonnet 5.6 (Max, Default Fallback)",
+      "version": null,
+      "retired": false,
+      "indices": {
+        "intelligence": 59.0,
+        "coding": null,
+        "agentic": null,
+        "finance_accounting": 67.0,
+        "strategy_ops": 68.0,
+        "legal": 64.0,
+        "healthcare_medical": 63.0,
+        "engineering": 63.0,
+        "economics": 64.0
+      },
+      "intelligence_cost_per_task_usd": 7.89,
+      "intelligence_cost_model_id": "33fa44c1-6be4-4eb6-9543-bca3a6f6a132",
+      "intelligence_cost_model_name": "Claude Sonnet 5.6 (Max, Default Fallback)",
+      "intelligence_cost_model_version": null,
+      "intelligence_cost_reasoning": "unknown",
+      "intelligence_cost_benchmark_version": "5.1",
+      "api_pricing": {
+        "input_per_million_usd": 2.0,
+        "output_per_million_usd": 10.0,
+        "cache_read_per_million_usd": null,
+        "cache_write_per_million_usd": 2.5
+      },
+      "performance": {
+        "output_tokens_per_second": null,
+        "time_to_first_token_ms": null
+      },
+      "benchmarks": [],
+      "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
+      "source_updated_at": "2026-12-22T11:37:45Z",
+      "source_kind": "official",
+      "data_origin": "aa_free_api"
+    },
+    {
       "id": "340fb211-4fad-41d3-87d5-ed0d0cd34088",
       "provider": "Multiverse Computing",
       "name": "HyperNova 60B 2605 (High, Based on gpt-oss-120b)",
@@ -14218,6 +14374,45 @@
       "data_origin": "aa_free_api"
     },
     {
+      "id": "48835014-e7ce-46c1-b892-c0c32a1cb157",
+      "provider": "Anthropic",
+      "name": "Claude Sonnet 5.6 (Xhigh, Default Fallback)",
+      "version": null,
+      "retired": false,
+      "indices": {
+        "intelligence": 57.0,
+        "coding": null,
+        "agentic": null,
+        "finance_accounting": 65.0,
+        "strategy_ops": 66.0,
+        "legal": 62.0,
+        "healthcare_medical": null,
+        "engineering": 61.0,
+        "economics": 63.0
+      },
+      "intelligence_cost_per_task_usd": 2.83,
+      "intelligence_cost_model_id": "48835014-e7ce-46c1-b892-c0c32a1cb157",
+      "intelligence_cost_model_name": "Claude Sonnet 5.6 (Xhigh, Default Fallback)",
+      "intelligence_cost_model_version": null,
+      "intelligence_cost_reasoning": "unknown",
+      "intelligence_cost_benchmark_version": "5.1",
+      "api_pricing": {
+        "input_per_million_usd": 2.0,
+        "output_per_million_usd": 10.0,
+        "cache_read_per_million_usd": null,
+        "cache_write_per_million_usd": 2.5
+      },
+      "performance": {
+        "output_tokens_per_second": null,
+        "time_to_first_token_ms": null
+      },
+      "benchmarks": [],
+      "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
+      "source_updated_at": "2026-12-22T11:37:45Z",
+      "source_kind": "official",
+      "data_origin": "aa_free_api"
+    },
+    {
       "id": "48e50f00-1fd1-4acc-b337-61078aa341e6",
       "provider": "OpenAI",
       "name": "GPT-5 (High)",
@@ -14799,6 +14994,45 @@
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
       "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_kind": "official",
+      "data_origin": "aa_free_api"
+    },
+    {
+      "id": "4e04b9e9-385d-4660-8645-a29301d6eca6",
+      "provider": "Anthropic",
+      "name": "Claude Sonnet 5.6 (High, Default Fallback)",
+      "version": null,
+      "retired": false,
+      "indices": {
+        "intelligence": 54.0,
+        "coding": null,
+        "agentic": null,
+        "finance_accounting": 63.0,
+        "strategy_ops": 65.0,
+        "legal": 60.0,
+        "healthcare_medical": null,
+        "engineering": 59.0,
+        "economics": 60.0
+      },
+      "intelligence_cost_per_task_usd": 1.42,
+      "intelligence_cost_model_id": "4e04b9e9-385d-4660-8645-a29301d6eca6",
+      "intelligence_cost_model_name": "Claude Sonnet 5.6 (High, Default Fallback)",
+      "intelligence_cost_model_version": null,
+      "intelligence_cost_reasoning": "unknown",
+      "intelligence_cost_benchmark_version": "5.1",
+      "api_pricing": {
+        "input_per_million_usd": 2.0,
+        "output_per_million_usd": 10.0,
+        "cache_read_per_million_usd": null,
+        "cache_write_per_million_usd": 2.5
+      },
+      "performance": {
+        "output_tokens_per_second": null,
+        "time_to_first_token_ms": null
+      },
+      "benchmarks": [],
+      "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
+      "source_updated_at": "2026-12-22T11:37:45Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -15583,6 +15817,45 @@
       "data_origin": "aa_free_api"
     },
     {
+      "id": "54a371c8-20a4-4ea9-a615-61d0cc549c63",
+      "provider": "Anthropic",
+      "name": "Claude Opus 5.6 (Xhigh, Default Fallback)",
+      "version": null,
+      "retired": false,
+      "indices": {
+        "intelligence": 62.0,
+        "coding": null,
+        "agentic": null,
+        "finance_accounting": 69.0,
+        "strategy_ops": 70.0,
+        "legal": 68.0,
+        "healthcare_medical": null,
+        "engineering": 67.0,
+        "economics": 67.0
+      },
+      "intelligence_cost_per_task_usd": 3.48,
+      "intelligence_cost_model_id": "54a371c8-20a4-4ea9-a615-61d0cc549c63",
+      "intelligence_cost_model_name": "Claude Opus 5.6 (Xhigh, Default Fallback)",
+      "intelligence_cost_model_version": null,
+      "intelligence_cost_reasoning": "unknown",
+      "intelligence_cost_benchmark_version": "5.1",
+      "api_pricing": {
+        "input_per_million_usd": 4.0,
+        "output_per_million_usd": 20.0,
+        "cache_read_per_million_usd": null,
+        "cache_write_per_million_usd": 5.0
+      },
+      "performance": {
+        "output_tokens_per_second": null,
+        "time_to_first_token_ms": null
+      },
+      "benchmarks": [],
+      "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
+      "source_updated_at": "2026-12-22T11:37:45Z",
+      "source_kind": "official",
+      "data_origin": "aa_free_api"
+    },
+    {
       "id": "54c7f3fc-7078-442a-b472-e8691257a88c",
       "provider": "IBM",
       "name": "Granite 4.0 350M",
@@ -15778,6 +16051,45 @@
       "data_origin": "aa_free_api"
     },
     {
+      "id": "57897275-148e-49b5-8004-e2559f729d7f",
+      "provider": "OpenAI",
+      "name": "GPT-6.3 Astra (Max, Default System Prompt)",
+      "version": null,
+      "retired": false,
+      "indices": {
+        "intelligence": null,
+        "coding": null,
+        "agentic": null,
+        "finance_accounting": null,
+        "strategy_ops": null,
+        "legal": null,
+        "healthcare_medical": null,
+        "engineering": null,
+        "economics": null
+      },
+      "intelligence_cost_per_task_usd": null,
+      "intelligence_cost_model_id": "57897275-148e-49b5-8004-e2559f729d7f",
+      "intelligence_cost_model_name": "GPT-6.3 Astra (Max, Default System Prompt)",
+      "intelligence_cost_model_version": null,
+      "intelligence_cost_reasoning": "unknown",
+      "intelligence_cost_benchmark_version": "5.1",
+      "api_pricing": {
+        "input_per_million_usd": null,
+        "output_per_million_usd": null,
+        "cache_read_per_million_usd": null,
+        "cache_write_per_million_usd": null
+      },
+      "performance": {
+        "output_tokens_per_second": null,
+        "time_to_first_token_ms": null
+      },
+      "benchmarks": [],
+      "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
+      "source_updated_at": "2026-12-22T11:37:45Z",
+      "source_kind": "official",
+      "data_origin": "aa_free_api"
+    },
+    {
       "id": "583498f2-dcb7-42ff-b705-40ce8ef87a88",
       "provider": "OpenAI",
       "name": "Astra for Law 6.2 (Max)",
@@ -15840,8 +16152,8 @@
       "intelligence_cost_reasoning": "unknown",
       "intelligence_cost_benchmark_version": "5.1",
       "api_pricing": {
-        "input_per_million_usd": 0.3,
-        "output_per_million_usd": 1.2,
+        "input_per_million_usd": 0.32,
+        "output_per_million_usd": 1.35,
         "cache_read_per_million_usd": null,
         "cache_write_per_million_usd": null
       },
@@ -15851,7 +16163,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_updated_at": "2026-12-22T11:37:45Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -18003,7 +18315,7 @@
     {
       "id": "665c67ca-09eb-48f0-a7a3-0096e1d5de51",
       "provider": "Kimi",
-      "name": "Kimi K3.1 Pro",
+      "name": "Kimi K3.1 Pro (Max)",
       "version": null,
       "retired": false,
       "indices": {
@@ -18019,7 +18331,7 @@
       },
       "intelligence_cost_per_task_usd": 4.59,
       "intelligence_cost_model_id": "665c67ca-09eb-48f0-a7a3-0096e1d5de51",
-      "intelligence_cost_model_name": "Kimi K3.1 Pro",
+      "intelligence_cost_model_name": "Kimi K3.1 Pro (Max)",
       "intelligence_cost_model_version": null,
       "intelligence_cost_reasoning": "unknown",
       "intelligence_cost_benchmark_version": "5.1",
@@ -18035,7 +18347,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_updated_at": "2026-12-22T11:37:45Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -18251,15 +18563,15 @@
         "engineering": 23.0,
         "economics": 29.0
       },
-      "intelligence_cost_per_task_usd": 0.41,
+      "intelligence_cost_per_task_usd": 0.5,
       "intelligence_cost_model_id": "69468cce-7b5c-414a-b498-41df4c34df85",
       "intelligence_cost_model_name": "Beam 1.0",
       "intelligence_cost_model_version": null,
       "intelligence_cost_reasoning": "unknown",
       "intelligence_cost_benchmark_version": "5.1",
       "api_pricing": {
-        "input_per_million_usd": 0.4,
-        "output_per_million_usd": 1.2,
+        "input_per_million_usd": 0.35,
+        "output_per_million_usd": 1.1,
         "cache_read_per_million_usd": null,
         "cache_write_per_million_usd": null
       },
@@ -18269,7 +18581,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_updated_at": "2026-12-22T11:37:45Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -19639,6 +19951,45 @@
       "data_origin": "aa_free_api"
     },
     {
+      "id": "73d020ae-d00f-4285-b185-d163d464b33c",
+      "provider": "Subquadratic",
+      "name": "SubQ Savant 1.5",
+      "version": null,
+      "retired": false,
+      "indices": {
+        "intelligence": 37.0,
+        "coding": null,
+        "agentic": null,
+        "finance_accounting": 46.0,
+        "strategy_ops": 55.0,
+        "legal": 41.0,
+        "healthcare_medical": 41.0,
+        "engineering": 40.0,
+        "economics": 44.0
+      },
+      "intelligence_cost_per_task_usd": 0.91,
+      "intelligence_cost_model_id": "73d020ae-d00f-4285-b185-d163d464b33c",
+      "intelligence_cost_model_name": "SubQ Savant 1.5",
+      "intelligence_cost_model_version": null,
+      "intelligence_cost_reasoning": "unknown",
+      "intelligence_cost_benchmark_version": "5.1",
+      "api_pricing": {
+        "input_per_million_usd": 0.1,
+        "output_per_million_usd": 0.5,
+        "cache_read_per_million_usd": null,
+        "cache_write_per_million_usd": null
+      },
+      "performance": {
+        "output_tokens_per_second": null,
+        "time_to_first_token_ms": null
+      },
+      "benchmarks": [],
+      "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
+      "source_updated_at": "2026-12-22T11:37:45Z",
+      "source_kind": "official",
+      "data_origin": "aa_free_api"
+    },
+    {
       "id": "744fa3c1-42a7-4995-b138-fb6be11f463c",
       "provider": "Google",
       "name": "Gemini 3.8 Flash (Medium)",
@@ -19967,15 +20318,15 @@
         "engineering": 34.0,
         "economics": 41.0
       },
-      "intelligence_cost_per_task_usd": 1.05,
+      "intelligence_cost_per_task_usd": 4.2,
       "intelligence_cost_model_id": "7658b3fe-bf11-42c1-a82b-05166eae1755",
       "intelligence_cost_model_name": "Ling 3.2 Flash",
       "intelligence_cost_model_version": null,
       "intelligence_cost_reasoning": "unknown",
       "intelligence_cost_benchmark_version": "5.1",
       "api_pricing": {
-        "input_per_million_usd": 0.075,
-        "output_per_million_usd": 0.22,
+        "input_per_million_usd": 0.3,
+        "output_per_million_usd": 0.9,
         "cache_read_per_million_usd": null,
         "cache_write_per_million_usd": null
       },
@@ -19985,7 +20336,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_updated_at": "2026-12-22T11:37:45Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -23032,6 +23383,45 @@
       "data_origin": "aa_free_api"
     },
     {
+      "id": "8dbfd68d-413f-4bfa-85e2-f862679a7268",
+      "provider": "Anthropic",
+      "name": "Claude Opus 5.6 (High, Default Fallback)",
+      "version": null,
+      "retired": false,
+      "indices": {
+        "intelligence": 61.0,
+        "coding": null,
+        "agentic": null,
+        "finance_accounting": 68.0,
+        "strategy_ops": 69.0,
+        "legal": 67.0,
+        "healthcare_medical": null,
+        "engineering": 66.0,
+        "economics": 66.0
+      },
+      "intelligence_cost_per_task_usd": 2.2,
+      "intelligence_cost_model_id": "8dbfd68d-413f-4bfa-85e2-f862679a7268",
+      "intelligence_cost_model_name": "Claude Opus 5.6 (High, Default Fallback)",
+      "intelligence_cost_model_version": null,
+      "intelligence_cost_reasoning": "unknown",
+      "intelligence_cost_benchmark_version": "5.1",
+      "api_pricing": {
+        "input_per_million_usd": 4.0,
+        "output_per_million_usd": 20.0,
+        "cache_read_per_million_usd": null,
+        "cache_write_per_million_usd": 5.0
+      },
+      "performance": {
+        "output_tokens_per_second": null,
+        "time_to_first_token_ms": null
+      },
+      "benchmarks": [],
+      "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
+      "source_updated_at": "2026-12-22T11:37:45Z",
+      "source_kind": "official",
+      "data_origin": "aa_free_api"
+    },
+    {
       "id": "8ddacd41-bf43-411b-aa30-43ebf0567dd8",
       "provider": "Google",
       "name": "Gemini 1.0 Pro",
@@ -24436,6 +24826,45 @@
       "data_origin": "aa_free_api"
     },
     {
+      "id": "9c369cb1-c6e7-4d29-a3a4-bd937efa02ce",
+      "provider": "Kimi",
+      "name": "Kimi K3.2 Flash",
+      "version": null,
+      "retired": false,
+      "indices": {
+        "intelligence": 43.0,
+        "coding": null,
+        "agentic": null,
+        "finance_accounting": 53.0,
+        "strategy_ops": 59.0,
+        "legal": 48.0,
+        "healthcare_medical": null,
+        "engineering": 47.0,
+        "economics": 53.0
+      },
+      "intelligence_cost_per_task_usd": null,
+      "intelligence_cost_model_id": "9c369cb1-c6e7-4d29-a3a4-bd937efa02ce",
+      "intelligence_cost_model_name": "Kimi K3.2 Flash",
+      "intelligence_cost_model_version": null,
+      "intelligence_cost_reasoning": "unknown",
+      "intelligence_cost_benchmark_version": "5.1",
+      "api_pricing": {
+        "input_per_million_usd": null,
+        "output_per_million_usd": null,
+        "cache_read_per_million_usd": null,
+        "cache_write_per_million_usd": null
+      },
+      "performance": {
+        "output_tokens_per_second": null,
+        "time_to_first_token_ms": null
+      },
+      "benchmarks": [],
+      "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
+      "source_updated_at": "2026-12-22T11:37:45Z",
+      "source_kind": "official",
+      "data_origin": "aa_free_api"
+    },
+    {
       "id": "9ca246a7-cf13-42c9-9182-5b5ad6b79026",
       "provider": "MiniMax",
       "name": "MiniMax M1 80k",
@@ -25060,6 +25489,45 @@
       "data_origin": "aa_free_api"
     },
     {
+      "id": "a2357475-4e83-47bf-91a7-bf69f9c24c90",
+      "provider": "Anthropic",
+      "name": "Claude Opus 5.6 (Max, Default Fallback)",
+      "version": null,
+      "retired": false,
+      "indices": {
+        "intelligence": 65.0,
+        "coding": null,
+        "agentic": null,
+        "finance_accounting": 70.0,
+        "strategy_ops": 74.0,
+        "legal": 69.0,
+        "healthcare_medical": 70.0,
+        "engineering": 69.0,
+        "economics": 69.0
+      },
+      "intelligence_cost_per_task_usd": 11.56,
+      "intelligence_cost_model_id": "a2357475-4e83-47bf-91a7-bf69f9c24c90",
+      "intelligence_cost_model_name": "Claude Opus 5.6 (Max, Default Fallback)",
+      "intelligence_cost_model_version": null,
+      "intelligence_cost_reasoning": "unknown",
+      "intelligence_cost_benchmark_version": "5.1",
+      "api_pricing": {
+        "input_per_million_usd": 4.0,
+        "output_per_million_usd": 20.0,
+        "cache_read_per_million_usd": null,
+        "cache_write_per_million_usd": 5.0
+      },
+      "performance": {
+        "output_tokens_per_second": null,
+        "time_to_first_token_ms": null
+      },
+      "benchmarks": [],
+      "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
+      "source_updated_at": "2026-12-22T11:37:45Z",
+      "source_kind": "official",
+      "data_origin": "aa_free_api"
+    },
+    {
       "id": "a29e66d6-1c3c-456a-8770-59ee3845b35d",
       "provider": "InclusionAI",
       "name": "Ring-1T",
@@ -25416,6 +25884,45 @@
       "public_page_source_url": "https://artificialanalysis.ai/models/comparisons/gemini-4-argon-vs-gpt-6-astra-low",
       "public_page_checked_at": "2026-10-18",
       "source_checked_at": "2026-10-18"
+    },
+    {
+      "id": "a4420f12-6102-455f-a699-d3fd4487be86",
+      "provider": "Anthropic",
+      "name": "Claude Opus 5.6 (Low, Default Fallback)",
+      "version": null,
+      "retired": false,
+      "indices": {
+        "intelligence": 59.0,
+        "coding": null,
+        "agentic": null,
+        "finance_accounting": 64.0,
+        "strategy_ops": 66.0,
+        "legal": 65.0,
+        "healthcare_medical": null,
+        "engineering": 64.0,
+        "economics": 63.0
+      },
+      "intelligence_cost_per_task_usd": 1.44,
+      "intelligence_cost_model_id": "a4420f12-6102-455f-a699-d3fd4487be86",
+      "intelligence_cost_model_name": "Claude Opus 5.6 (Low, Default Fallback)",
+      "intelligence_cost_model_version": null,
+      "intelligence_cost_reasoning": "unknown",
+      "intelligence_cost_benchmark_version": "5.1",
+      "api_pricing": {
+        "input_per_million_usd": 4.0,
+        "output_per_million_usd": 20.0,
+        "cache_read_per_million_usd": null,
+        "cache_write_per_million_usd": 5.0
+      },
+      "performance": {
+        "output_tokens_per_second": null,
+        "time_to_first_token_ms": null
+      },
+      "benchmarks": [],
+      "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
+      "source_updated_at": "2026-12-22T11:37:45Z",
+      "source_kind": "official",
+      "data_origin": "aa_free_api"
     },
     {
       "id": "a5092ece-d5a7-461f-b036-3faef262423f",
@@ -28300,6 +28807,45 @@
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
       "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_kind": "official",
+      "data_origin": "aa_free_api"
+    },
+    {
+      "id": "ba23f5c7-86e7-4292-913b-f6602720d8cd",
+      "provider": "Anthropic",
+      "name": "Claude Sonnet 5.6 (Medium, Default Fallback)",
+      "version": null,
+      "retired": false,
+      "indices": {
+        "intelligence": 49.0,
+        "coding": null,
+        "agentic": null,
+        "finance_accounting": 59.0,
+        "strategy_ops": 61.0,
+        "legal": 57.0,
+        "healthcare_medical": null,
+        "engineering": 54.0,
+        "economics": 57.0
+      },
+      "intelligence_cost_per_task_usd": 0.74,
+      "intelligence_cost_model_id": "ba23f5c7-86e7-4292-913b-f6602720d8cd",
+      "intelligence_cost_model_name": "Claude Sonnet 5.6 (Medium, Default Fallback)",
+      "intelligence_cost_model_version": null,
+      "intelligence_cost_reasoning": "unknown",
+      "intelligence_cost_benchmark_version": "5.1",
+      "api_pricing": {
+        "input_per_million_usd": 2.0,
+        "output_per_million_usd": 10.0,
+        "cache_read_per_million_usd": null,
+        "cache_write_per_million_usd": 2.5
+      },
+      "performance": {
+        "output_tokens_per_second": null,
+        "time_to_first_token_ms": null
+      },
+      "benchmarks": [],
+      "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
+      "source_updated_at": "2026-12-22T11:37:45Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -34049,7 +34595,7 @@
         "finance_accounting": 64.0,
         "strategy_ops": 66.0,
         "legal": 63.0,
-        "healthcare_medical": null,
+        "healthcare_medical": 59.0,
         "engineering": 59.0,
         "economics": 62.0
       },
@@ -34071,7 +34617,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_updated_at": "2026-12-22T11:37:45Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -34657,6 +35203,45 @@
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
       "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_kind": "official",
+      "data_origin": "aa_free_api"
+    },
+    {
+      "id": "eeca496e-b9fa-4290-b47c-2ab23e1bfd87",
+      "provider": "Meta",
+      "name": "Muse Ember 1.1 (Xhigh)",
+      "version": null,
+      "retired": false,
+      "indices": {
+        "intelligence": 35.0,
+        "coding": null,
+        "agentic": null,
+        "finance_accounting": 46.0,
+        "strategy_ops": 45.0,
+        "legal": 40.0,
+        "healthcare_medical": null,
+        "engineering": 41.0,
+        "economics": 45.0
+      },
+      "intelligence_cost_per_task_usd": 0.0733,
+      "intelligence_cost_model_id": "eeca496e-b9fa-4290-b47c-2ab23e1bfd87",
+      "intelligence_cost_model_name": "Muse Ember 1.1 (Xhigh)",
+      "intelligence_cost_model_version": null,
+      "intelligence_cost_reasoning": "unknown",
+      "intelligence_cost_benchmark_version": "5.1",
+      "api_pricing": {
+        "input_per_million_usd": 0.07,
+        "output_per_million_usd": 0.35,
+        "cache_read_per_million_usd": null,
+        "cache_write_per_million_usd": null
+      },
+      "performance": {
+        "output_tokens_per_second": null,
+        "time_to_first_token_ms": null
+      },
+      "benchmarks": [],
+      "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
+      "source_updated_at": "2026-12-22T11:37:45Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },

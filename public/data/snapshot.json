@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "region": "US",
   "currency": "USD",
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-27",
   "index_versions": {
     "intelligence_api": "5.1",
     "intelligence_methodology": "v4.3.2",
@@ -6668,7 +6668,7 @@
         "engineering": 33.0,
         "economics": 40.0
       },
-      "intelligence_cost_per_task_usd": 1.15,
+      "intelligence_cost_per_task_usd": 0.79,
       "intelligence_cost_model_id": "0cb139e2-02de-4c49-b7b4-b174937a83fc",
       "intelligence_cost_model_name": "ERNIE 5.5 Flash Preview",
       "intelligence_cost_model_version": null,
@@ -6686,7 +6686,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-24T11:29:11Z",
+      "source_updated_at": "2026-12-27T11:10:15Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -8111,7 +8111,7 @@
         "engineering": 32.0,
         "economics": 38.0
       },
-      "intelligence_cost_per_task_usd": 0.81,
+      "intelligence_cost_per_task_usd": 1.26,
       "intelligence_cost_model_id": "19496b81-9f41-4214-a77a-1df803b3c5ae",
       "intelligence_cost_model_name": "GLM-5.3-Flash (Max)",
       "intelligence_cost_model_version": null,
@@ -8129,7 +8129,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_updated_at": "2026-12-27T11:10:15Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -10295,7 +10295,7 @@
         "engineering": 30.0,
         "economics": 37.0
       },
-      "intelligence_cost_per_task_usd": 3.43,
+      "intelligence_cost_per_task_usd": 8.42,
       "intelligence_cost_model_id": "2a3c5c25-033f-441e-aa6b-6c0b6154b3f7",
       "intelligence_cost_model_name": "GLM-5.4 (Low)",
       "intelligence_cost_model_version": null,
@@ -10313,7 +10313,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-24T11:29:11Z",
+      "source_updated_at": "2026-12-27T11:10:15Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -10529,7 +10529,7 @@
         "engineering": 56.0,
         "economics": 59.0
       },
-      "intelligence_cost_per_task_usd": 2.18,
+      "intelligence_cost_per_task_usd": 3.58,
       "intelligence_cost_model_id": "2ba1a8f6-e052-4a33-b178-4db1e86157e4",
       "intelligence_cost_model_name": "Gemini 4 Neon (Medium)",
       "intelligence_cost_model_version": null,
@@ -10547,7 +10547,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_updated_at": "2026-12-27T11:10:15Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -14585,7 +14585,7 @@
         "engineering": 34.0,
         "economics": 44.0
       },
-      "intelligence_cost_per_task_usd": 0.21,
+      "intelligence_cost_per_task_usd": 0.27,
       "intelligence_cost_model_id": "497fca04-bd63-40c4-a28f-346bbe8d57fe",
       "intelligence_cost_model_name": "Gemini Helium (Low)",
       "intelligence_cost_model_version": null,
@@ -14603,7 +14603,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_updated_at": "2026-12-27T11:10:15Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -18524,7 +18524,7 @@
         "engineering": 23.0,
         "economics": 29.0
       },
-      "intelligence_cost_per_task_usd": 0.5,
+      "intelligence_cost_per_task_usd": 0.39,
       "intelligence_cost_model_id": "69468cce-7b5c-414a-b498-41df4c34df85",
       "intelligence_cost_model_name": "Beam 1.0",
       "intelligence_cost_model_version": null,
@@ -18542,7 +18542,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-22T11:37:45Z",
+      "source_updated_at": "2026-12-27T11:10:15Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -20279,7 +20279,7 @@
         "engineering": 34.0,
         "economics": 41.0
       },
-      "intelligence_cost_per_task_usd": 4.06,
+      "intelligence_cost_per_task_usd": 6.25,
       "intelligence_cost_model_id": "7658b3fe-bf11-42c1-a82b-05166eae1755",
       "intelligence_cost_model_name": "Ling 3.2 Flash",
       "intelligence_cost_model_version": null,
@@ -20297,7 +20297,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-24T11:29:11Z",
+      "source_updated_at": "2026-12-27T11:10:15Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -21215,7 +21215,7 @@
         "engineering": 64.0,
         "economics": 64.0
       },
-      "intelligence_cost_per_task_usd": 7.54,
+      "intelligence_cost_per_task_usd": 10.81,
       "intelligence_cost_model_id": "7c667f2d-0149-4eb1-864c-7e66c166ad88",
       "intelligence_cost_model_name": "Gemini 4 Neon (Xhigh)",
       "intelligence_cost_model_version": null,
@@ -21233,7 +21233,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-24T11:29:11Z",
+      "source_updated_at": "2026-12-27T11:10:15Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -26526,7 +26526,7 @@
         "engineering": 29.0,
         "economics": 38.0
       },
-      "intelligence_cost_per_task_usd": 0.15,
+      "intelligence_cost_per_task_usd": 0.18,
       "intelligence_cost_model_id": "a862575e-913e-4fa0-b3db-910544ed70bc",
       "intelligence_cost_model_name": "Gemini Helium (Minimal)",
       "intelligence_cost_model_version": null,
@@ -26544,7 +26544,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_updated_at": "2026-12-27T11:10:15Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -31713,7 +31713,7 @@
         "engineering": 20.0,
         "economics": 29.0
       },
-      "intelligence_cost_per_task_usd": 0.93,
+      "intelligence_cost_per_task_usd": 0.25,
       "intelligence_cost_model_id": "d3592abd-9b12-48be-abef-69e77074771c",
       "intelligence_cost_model_name": "Qwen4 35B A3B (Non-reasoning)",
       "intelligence_cost_model_version": null,
@@ -31731,7 +31731,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-24T11:29:11Z",
+      "source_updated_at": "2026-12-27T11:10:15Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -33156,7 +33156,7 @@
         "engineering": 31.0,
         "economics": 38.0
       },
-      "intelligence_cost_per_task_usd": 0.69,
+      "intelligence_cost_per_task_usd": 0.24,
       "intelligence_cost_model_id": "ddfa876f-ec7d-4b90-8d60-24b6dde38328",
       "intelligence_cost_model_name": "Qwen4 35B A3B (Xhigh)",
       "intelligence_cost_model_version": null,
@@ -33174,7 +33174,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-24T11:29:11Z",
+      "source_updated_at": "2026-12-27T11:10:15Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -33819,7 +33819,7 @@
         "engineering": 22.0,
         "economics": 27.0
       },
-      "intelligence_cost_per_task_usd": 0.88,
+      "intelligence_cost_per_task_usd": 0.7,
       "intelligence_cost_model_id": "e2c0623e-c855-4a61-bb66-be1f1ed43234",
       "intelligence_cost_model_name": "Nemotron 3.5 Super VL",
       "intelligence_cost_model_version": null,
@@ -33837,7 +33837,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-24T11:29:11Z",
+      "source_updated_at": "2026-12-27T11:10:15Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -34716,7 +34716,7 @@
         "engineering": 31.0,
         "economics": 38.0
       },
-      "intelligence_cost_per_task_usd": 2.77,
+      "intelligence_cost_per_task_usd": 1.79,
       "intelligence_cost_model_id": "ea5019ae-b0b7-49a5-80b3-0e584807af0f",
       "intelligence_cost_model_name": "Mistral Large 4 (High)",
       "intelligence_cost_model_version": null,
@@ -34734,7 +34734,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_updated_at": "2026-12-27T11:10:15Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -36471,7 +36471,7 @@
         "engineering": 43.0,
         "economics": 50.0
       },
-      "intelligence_cost_per_task_usd": 6.57,
+      "intelligence_cost_per_task_usd": 9.25,
       "intelligence_cost_model_id": "fb2872e1-cd16-4f4d-8ef1-fcd7682ec0b5",
       "intelligence_cost_model_name": "GLM-5.4 (Max)",
       "intelligence_cost_model_version": null,
@@ -36489,7 +36489,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-24T11:29:11Z",
+      "source_updated_at": "2026-12-27T11:10:15Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -37017,7 +37017,7 @@
         "engineering": 46.0,
         "economics": 53.0
       },
-      "intelligence_cost_per_task_usd": 3.65,
+      "intelligence_cost_per_task_usd": 2.38,
       "intelligence_cost_model_id": "fef6625d-9097-45f6-95c0-bcaa06e3d8e1",
       "intelligence_cost_model_name": "Qwen4 Max",
       "intelligence_cost_model_version": null,
@@ -37035,7 +37035,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-24T11:29:11Z",
+      "source_updated_at": "2026-12-27T11:10:15Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },

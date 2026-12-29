@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "region": "US",
   "currency": "USD",
-  "as_of": "2026-12-27",
+  "as_of": "2026-12-29",
   "index_versions": {
     "intelligence_api": "5.1",
     "intelligence_methodology": "v4.3.2",
@@ -5287,6 +5287,45 @@
       "data_origin": "aa_free_api"
     },
     {
+      "id": "02b01c84-c06e-4906-b3c7-648445538cad",
+      "provider": "Kimi",
+      "name": "Kimi K3.2 Flash (Low)",
+      "version": null,
+      "retired": false,
+      "indices": {
+        "intelligence": 28.0,
+        "coding": null,
+        "agentic": null,
+        "finance_accounting": 38.0,
+        "strategy_ops": 50.0,
+        "legal": 35.0,
+        "healthcare_medical": null,
+        "engineering": 29.0,
+        "economics": 37.0
+      },
+      "intelligence_cost_per_task_usd": 0.35,
+      "intelligence_cost_model_id": "02b01c84-c06e-4906-b3c7-648445538cad",
+      "intelligence_cost_model_name": "Kimi K3.2 Flash (Low)",
+      "intelligence_cost_model_version": null,
+      "intelligence_cost_reasoning": "unknown",
+      "intelligence_cost_benchmark_version": "5.1",
+      "api_pricing": {
+        "input_per_million_usd": 0.3,
+        "output_per_million_usd": 1.2,
+        "cache_read_per_million_usd": null,
+        "cache_write_per_million_usd": 0.6
+      },
+      "performance": {
+        "output_tokens_per_second": null,
+        "time_to_first_token_ms": null
+      },
+      "benchmarks": [],
+      "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
+      "source_updated_at": "2026-12-29T12:33:57Z",
+      "source_kind": "official",
+      "data_origin": "aa_free_api"
+    },
+    {
       "id": "033ade17-d9ec-44e0-b792-b5f1fcd5ab4c",
       "provider": "Google",
       "name": "Gemini 3.5 Flash (Minimal)",
@@ -9577,6 +9616,45 @@
       "data_origin": "aa_free_api"
     },
     {
+      "id": "24b0b301-21de-4a84-804a-00634d169703",
+      "provider": "DeepSeek",
+      "name": "DeepSeek V4.1 Flash 1214 (Non-reasoning)",
+      "version": null,
+      "retired": false,
+      "indices": {
+        "intelligence": 25.0,
+        "coding": null,
+        "agentic": null,
+        "finance_accounting": 40.0,
+        "strategy_ops": 41.0,
+        "legal": 33.0,
+        "healthcare_medical": null,
+        "engineering": 28.0,
+        "economics": 35.0
+      },
+      "intelligence_cost_per_task_usd": 0.72,
+      "intelligence_cost_model_id": "24b0b301-21de-4a84-804a-00634d169703",
+      "intelligence_cost_model_name": "DeepSeek V4.1 Flash 1214 (Non-reasoning)",
+      "intelligence_cost_model_version": null,
+      "intelligence_cost_reasoning": "unknown",
+      "intelligence_cost_benchmark_version": "5.1",
+      "api_pricing": {
+        "input_per_million_usd": 0.3,
+        "output_per_million_usd": 1.2,
+        "cache_read_per_million_usd": null,
+        "cache_write_per_million_usd": null
+      },
+      "performance": {
+        "output_tokens_per_second": null,
+        "time_to_first_token_ms": null
+      },
+      "benchmarks": [],
+      "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
+      "source_updated_at": "2026-12-29T12:33:57Z",
+      "source_kind": "official",
+      "data_origin": "aa_free_api"
+    },
+    {
       "id": "24d8fdfe-6241-424e-b7b7-1b6efb06e4fb",
       "provider": "Xiaomi",
       "name": "MiMo-V2.6-Pro",
@@ -11523,6 +11601,45 @@
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
       "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_kind": "official",
+      "data_origin": "aa_free_api"
+    },
+    {
+      "id": "331ed8b8-a684-44db-a1a3-019686db1dda",
+      "provider": "DeepSeek",
+      "name": "DeepSeek V4.1 Flash 1214 (Low)",
+      "version": null,
+      "retired": false,
+      "indices": {
+        "intelligence": 35.0,
+        "coding": null,
+        "agentic": null,
+        "finance_accounting": 44.0,
+        "strategy_ops": 53.0,
+        "legal": 41.0,
+        "healthcare_medical": null,
+        "engineering": 38.0,
+        "economics": 42.0
+      },
+      "intelligence_cost_per_task_usd": 0.77,
+      "intelligence_cost_model_id": "331ed8b8-a684-44db-a1a3-019686db1dda",
+      "intelligence_cost_model_name": "DeepSeek V4.1 Flash 1214 (Low)",
+      "intelligence_cost_model_version": null,
+      "intelligence_cost_reasoning": "unknown",
+      "intelligence_cost_benchmark_version": "5.1",
+      "api_pricing": {
+        "input_per_million_usd": 0.3,
+        "output_per_million_usd": 1.2,
+        "cache_read_per_million_usd": null,
+        "cache_write_per_million_usd": null
+      },
+      "performance": {
+        "output_tokens_per_second": null,
+        "time_to_first_token_ms": null
+      },
+      "benchmarks": [],
+      "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
+      "source_updated_at": "2026-12-29T12:33:57Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -16776,8 +16893,8 @@
       "intelligence_cost_reasoning": "unknown",
       "intelligence_cost_benchmark_version": "5.1",
       "api_pricing": {
-        "input_per_million_usd": 0.6,
-        "output_per_million_usd": 2.4,
+        "input_per_million_usd": 0.55,
+        "output_per_million_usd": 2.3,
         "cache_read_per_million_usd": null,
         "cache_write_per_million_usd": null
       },
@@ -16787,7 +16904,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-24T11:29:11Z",
+      "source_updated_at": "2026-12-29T12:33:57Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -17985,8 +18102,8 @@
       "intelligence_cost_reasoning": "unknown",
       "intelligence_cost_benchmark_version": "5.1",
       "api_pricing": {
-        "input_per_million_usd": 0.3,
-        "output_per_million_usd": 0.9,
+        "input_per_million_usd": 0.19,
+        "output_per_million_usd": 1.4,
         "cache_read_per_million_usd": null,
         "cache_write_per_million_usd": null
       },
@@ -17996,7 +18113,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_updated_at": "2026-12-29T12:33:57Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -18524,14 +18641,14 @@
         "engineering": 23.0,
         "economics": 29.0
       },
-      "intelligence_cost_per_task_usd": 0.39,
+      "intelligence_cost_per_task_usd": 0.38,
       "intelligence_cost_model_id": "69468cce-7b5c-414a-b498-41df4c34df85",
       "intelligence_cost_model_name": "Beam 1.0",
       "intelligence_cost_model_version": null,
       "intelligence_cost_reasoning": "unknown",
       "intelligence_cost_benchmark_version": "5.1",
       "api_pricing": {
-        "input_per_million_usd": 0.35,
+        "input_per_million_usd": 0.33,
         "output_per_million_usd": 1.1,
         "cache_read_per_million_usd": null,
         "cache_write_per_million_usd": null
@@ -18542,7 +18659,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-27T11:10:15Z",
+      "source_updated_at": "2026-12-29T12:33:57Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -20481,8 +20598,8 @@
       "intelligence_cost_reasoning": "unknown",
       "intelligence_cost_benchmark_version": "5.1",
       "api_pricing": {
-        "input_per_million_usd": 0.055,
-        "output_per_million_usd": 0.22,
+        "input_per_million_usd": 0.05,
+        "output_per_million_usd": 0.2,
         "cache_read_per_million_usd": null,
         "cache_write_per_million_usd": null
       },
@@ -20492,7 +20609,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_updated_at": "2026-12-29T12:33:57Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -20922,6 +21039,45 @@
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
       "source_updated_at": "2026-12-23T11:29:22Z",
+      "source_kind": "official",
+      "data_origin": "aa_free_api"
+    },
+    {
+      "id": "7a3ce728-c809-4c53-a207-720d0a24c114",
+      "provider": "Kimi",
+      "name": "Kimi K3.2 Flash (Medium)",
+      "version": null,
+      "retired": false,
+      "indices": {
+        "intelligence": 33.0,
+        "coding": null,
+        "agentic": null,
+        "finance_accounting": 42.0,
+        "strategy_ops": 53.0,
+        "legal": 38.0,
+        "healthcare_medical": null,
+        "engineering": 34.0,
+        "economics": 41.0
+      },
+      "intelligence_cost_per_task_usd": 0.59,
+      "intelligence_cost_model_id": "7a3ce728-c809-4c53-a207-720d0a24c114",
+      "intelligence_cost_model_name": "Kimi K3.2 Flash (Medium)",
+      "intelligence_cost_model_version": null,
+      "intelligence_cost_reasoning": "unknown",
+      "intelligence_cost_benchmark_version": "5.1",
+      "api_pricing": {
+        "input_per_million_usd": 0.3,
+        "output_per_million_usd": 1.2,
+        "cache_read_per_million_usd": null,
+        "cache_write_per_million_usd": 0.6
+      },
+      "performance": {
+        "output_tokens_per_second": null,
+        "time_to_first_token_ms": null
+      },
+      "benchmarks": [],
+      "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
+      "source_updated_at": "2026-12-29T12:33:57Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -22041,8 +22197,8 @@
       "intelligence_cost_reasoning": "unknown",
       "intelligence_cost_benchmark_version": "5.1",
       "api_pricing": {
-        "input_per_million_usd": 1.0,
-        "output_per_million_usd": 3.0,
+        "input_per_million_usd": null,
+        "output_per_million_usd": null,
         "cache_read_per_million_usd": null,
         "cache_write_per_million_usd": null
       },
@@ -22052,7 +22208,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_updated_at": "2026-12-29T12:33:57Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -22697,17 +22853,17 @@
         "engineering": 46.0,
         "economics": 50.0
       },
-      "intelligence_cost_per_task_usd": null,
+      "intelligence_cost_per_task_usd": 4.58,
       "intelligence_cost_model_id": "883e83b3-b4f0-4045-9f0b-5a98405cb38e",
       "intelligence_cost_model_name": "Ling 3.3 Flash",
       "intelligence_cost_model_version": null,
       "intelligence_cost_reasoning": "unknown",
       "intelligence_cost_benchmark_version": "5.1",
       "api_pricing": {
-        "input_per_million_usd": null,
-        "output_per_million_usd": null,
+        "input_per_million_usd": 0.35,
+        "output_per_million_usd": 1.4,
         "cache_read_per_million_usd": null,
-        "cache_write_per_million_usd": null
+        "cache_write_per_million_usd": 0.35
       },
       "performance": {
         "output_tokens_per_second": null,
@@ -22715,7 +22871,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-26T10:58:56Z",
+      "source_updated_at": "2026-12-29T12:33:57Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -23145,6 +23301,45 @@
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
       "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_kind": "official",
+      "data_origin": "aa_free_api"
+    },
+    {
+      "id": "8bcfc967-af28-48bc-b5a7-1ac3cc693d6e",
+      "provider": "Kimi",
+      "name": "Kimi K3.2 Flash (High)",
+      "version": null,
+      "retired": false,
+      "indices": {
+        "intelligence": 39.0,
+        "coding": null,
+        "agentic": null,
+        "finance_accounting": 46.0,
+        "strategy_ops": 55.0,
+        "legal": 43.0,
+        "healthcare_medical": null,
+        "engineering": 41.0,
+        "economics": 46.0
+      },
+      "intelligence_cost_per_task_usd": 0.8,
+      "intelligence_cost_model_id": "8bcfc967-af28-48bc-b5a7-1ac3cc693d6e",
+      "intelligence_cost_model_name": "Kimi K3.2 Flash (High)",
+      "intelligence_cost_model_version": null,
+      "intelligence_cost_reasoning": "unknown",
+      "intelligence_cost_benchmark_version": "5.1",
+      "api_pricing": {
+        "input_per_million_usd": 0.3,
+        "output_per_million_usd": 1.2,
+        "cache_read_per_million_usd": null,
+        "cache_write_per_million_usd": 0.6
+      },
+      "performance": {
+        "output_tokens_per_second": null,
+        "time_to_first_token_ms": null
+      },
+      "benchmarks": [],
+      "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
+      "source_updated_at": "2026-12-29T12:33:57Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -28109,6 +28304,45 @@
       "data_origin": "aa_free_api"
     },
     {
+      "id": "b36a1ebd-b5f3-439c-acd6-1384171db8ed",
+      "provider": "Kimi",
+      "name": "Kimi K3.2 Flash (Xhigh)",
+      "version": null,
+      "retired": false,
+      "indices": {
+        "intelligence": 41.0,
+        "coding": null,
+        "agentic": null,
+        "finance_accounting": 49.0,
+        "strategy_ops": 56.0,
+        "legal": 44.0,
+        "healthcare_medical": null,
+        "engineering": 43.0,
+        "economics": 48.0
+      },
+      "intelligence_cost_per_task_usd": 0.96,
+      "intelligence_cost_model_id": "b36a1ebd-b5f3-439c-acd6-1384171db8ed",
+      "intelligence_cost_model_name": "Kimi K3.2 Flash (Xhigh)",
+      "intelligence_cost_model_version": null,
+      "intelligence_cost_reasoning": "unknown",
+      "intelligence_cost_benchmark_version": "5.1",
+      "api_pricing": {
+        "input_per_million_usd": 0.3,
+        "output_per_million_usd": 1.2,
+        "cache_read_per_million_usd": null,
+        "cache_write_per_million_usd": 0.6
+      },
+      "performance": {
+        "output_tokens_per_second": null,
+        "time_to_first_token_ms": null
+      },
+      "benchmarks": [],
+      "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
+      "source_updated_at": "2026-12-29T12:33:57Z",
+      "source_kind": "official",
+      "data_origin": "aa_free_api"
+    },
+    {
       "id": "b36ff8f3-0323-49d1-a063-ab09704fdb0c",
       "provider": "Amazon",
       "name": "Nova 2.0 Omni (Low)",
@@ -31837,8 +32071,8 @@
       "intelligence_cost_reasoning": "unknown",
       "intelligence_cost_benchmark_version": "5.1",
       "api_pricing": {
-        "input_per_million_usd": 1.0,
-        "output_per_million_usd": 3.0,
+        "input_per_million_usd": null,
+        "output_per_million_usd": null,
         "cache_read_per_million_usd": null,
         "cache_write_per_million_usd": null
       },
@@ -31848,7 +32082,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_updated_at": "2026-12-29T12:33:57Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },

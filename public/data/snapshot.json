@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "region": "US",
   "currency": "USD",
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "index_versions": {
     "intelligence_api": "5.1",
     "intelligence_methodology": "v4.3.2",
@@ -8423,7 +8423,7 @@
         "engineering": 65.0,
         "economics": 65.0
       },
-      "intelligence_cost_per_task_usd": 8.71,
+      "intelligence_cost_per_task_usd": 9.33,
       "intelligence_cost_model_id": "1bb40beb-8574-4b7a-94ed-501ebca201d2",
       "intelligence_cost_model_name": "GPT-6.3 Astra (Max)",
       "intelligence_cost_model_version": null,
@@ -8441,7 +8441,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-24T11:29:11Z",
+      "source_updated_at": "2026-12-30T11:53:36Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -9710,7 +9710,7 @@
         "engineering": 62.0,
         "economics": 63.0
       },
-      "intelligence_cost_per_task_usd": 3.38,
+      "intelligence_cost_per_task_usd": 3.39,
       "intelligence_cost_model_id": "259b56fc-e0f5-47e6-9021-6ee474af7520",
       "intelligence_cost_model_name": "GPT-6.3 Astra (Xhigh)",
       "intelligence_cost_model_version": null,
@@ -9728,7 +9728,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-24T11:29:11Z",
+      "source_updated_at": "2026-12-30T11:53:36Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -13142,7 +13142,7 @@
         "engineering": 63.0,
         "economics": 65.0
       },
-      "intelligence_cost_per_task_usd": 30.53,
+      "intelligence_cost_per_task_usd": 32.18,
       "intelligence_cost_model_id": "3fcc54ac-145a-4c15-8d8b-59728c07c526",
       "intelligence_cost_model_name": "GPT-6.3 Astra (Persistent)",
       "intelligence_cost_model_version": null,
@@ -13160,7 +13160,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-24T11:29:11Z",
+      "source_updated_at": "2026-12-30T11:53:36Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -20240,7 +20240,7 @@
         "engineering": 61.0,
         "economics": 61.0
       },
-      "intelligence_cost_per_task_usd": 2.39,
+      "intelligence_cost_per_task_usd": 2.4,
       "intelligence_cost_model_id": "76111b32-7646-4ecc-8b47-441b4cac4103",
       "intelligence_cost_model_name": "GPT-6.3 Astra (High)",
       "intelligence_cost_model_version": null,
@@ -20258,7 +20258,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_updated_at": "2026-12-30T11:53:36Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },

@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "region": "US",
   "currency": "USD",
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "index_versions": {
     "intelligence_api": "5.1",
     "intelligence_methodology": "v4.3.2",
@@ -5639,7 +5639,7 @@
     },
     {
       "id": "04787c2b-0751-4269-8029-075b727d7aed",
-      "provider": "SpaceXAI",
+      "provider": "SpaceX",
       "name": "Grok 4.20 0309 (Reasoning)",
       "version": null,
       "retired": false,
@@ -5672,7 +5672,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_updated_at": "2027-01-01T12:50:11Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -6575,7 +6575,7 @@
     },
     {
       "id": "0b7efa66-2115-49e0-a1b7-a2ba225fe9f6",
-      "provider": "SpaceXAI",
+      "provider": "SpaceX",
       "name": "Grok Build 0.1 0616",
       "version": null,
       "retired": false,
@@ -6608,7 +6608,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_updated_at": "2027-01-01T12:50:11Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -9032,7 +9032,7 @@
     },
     {
       "id": "208c16f0-8c5b-4524-ac8a-ac74c02e80a9",
-      "provider": "SpaceXAI",
+      "provider": "SpaceX",
       "name": "Grok 4.7 (Low)",
       "version": null,
       "retired": false,
@@ -9065,7 +9065,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-31T12:20:31Z",
+      "source_updated_at": "2027-01-01T12:50:11Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -9344,7 +9344,7 @@
     },
     {
       "id": "23149f9b-c904-43e2-9ec4-afa2bf843941",
-      "provider": "SpaceXAI",
+      "provider": "SpaceX",
       "name": "Grok 4.1 Fast (Reasoning)",
       "version": null,
       "retired": false,
@@ -9377,7 +9377,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_updated_at": "2027-01-01T12:50:11Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -9500,7 +9500,7 @@
     },
     {
       "id": "2443ac9e-a3db-423d-accb-8963f6fb0a53",
-      "provider": "SpaceXAI",
+      "provider": "SpaceX",
       "name": "Grok 3",
       "version": null,
       "retired": false,
@@ -9533,7 +9533,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_updated_at": "2027-01-01T12:50:11Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -9773,7 +9773,7 @@
     },
     {
       "id": "26614164-6840-4e17-a65a-2deb2fe7e87b",
-      "provider": "SpaceXAI",
+      "provider": "SpaceX",
       "name": "Grok 4.6 (Medium)",
       "version": null,
       "retired": false,
@@ -9806,7 +9806,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_updated_at": "2027-01-01T12:50:11Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -10007,7 +10007,7 @@
     },
     {
       "id": "272f5f03-aea9-4675-a244-2b753b618cdf",
-      "provider": "SpaceXAI",
+      "provider": "SpaceX",
       "name": "Grok 4.7 (High)",
       "version": null,
       "retired": false,
@@ -10040,7 +10040,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-31T12:20:31Z",
+      "source_updated_at": "2027-01-01T12:50:11Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -10202,7 +10202,7 @@
     },
     {
       "id": "291a510a-dcc0-40df-8a80-b3aa31900a6c",
-      "provider": "SpaceXAI",
+      "provider": "SpaceX",
       "name": "Grok 2 (Dec '24)",
       "version": null,
       "retired": false,
@@ -10235,7 +10235,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_updated_at": "2027-01-01T12:50:11Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -10982,7 +10982,7 @@
     },
     {
       "id": "2dbb6dc7-8c40-4b6d-af9c-cf805f83b79a",
-      "provider": "SpaceXAI",
+      "provider": "SpaceX",
       "name": "Grok 4 Fast (Non-reasoning)",
       "version": null,
       "retired": false,
@@ -11015,7 +11015,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_updated_at": "2027-01-01T12:50:11Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -14804,7 +14804,7 @@
     },
     {
       "id": "49fd01f9-887d-4479-b8ce-771a81ecef4e",
-      "provider": "SpaceXAI",
+      "provider": "SpaceX",
       "name": "Grok 4.1 Fast (Non-reasoning)",
       "version": null,
       "retired": false,
@@ -14837,7 +14837,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_updated_at": "2027-01-01T12:50:11Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -14960,7 +14960,7 @@
     },
     {
       "id": "4c111fbc-d13a-42b4-858c-1dc17fe3c1d1",
-      "provider": "SpaceXAI",
+      "provider": "SpaceX",
       "name": "Grok-1",
       "version": null,
       "retired": false,
@@ -14993,7 +14993,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_updated_at": "2027-01-01T12:50:11Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -15506,7 +15506,7 @@
     },
     {
       "id": "523125f4-a1da-4990-9abd-dd08a069100e",
-      "provider": "SpaceXAI",
+      "provider": "SpaceX",
       "name": "Grok 4.20 0309 (Non-reasoning)",
       "version": null,
       "retired": false,
@@ -15539,7 +15539,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_updated_at": "2027-01-01T12:50:11Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -16091,7 +16091,7 @@
     },
     {
       "id": "573bbd93-114c-4b71-9ede-a73a7d4bdf84",
-      "provider": "SpaceXAI",
+      "provider": "SpaceX",
       "name": "Grok 4 Fast (Reasoning)",
       "version": null,
       "retired": false,
@@ -16124,7 +16124,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_updated_at": "2027-01-01T12:50:11Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -16364,7 +16364,7 @@
     },
     {
       "id": "59627802-1546-422c-9a65-65b61c022d36",
-      "provider": "SpaceXAI",
+      "provider": "SpaceX",
       "name": "Grok 4.7 (Xhigh)",
       "version": null,
       "retired": false,
@@ -16397,7 +16397,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-31T12:20:31Z",
+      "source_updated_at": "2027-01-01T12:50:11Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -17534,7 +17534,7 @@
     },
     {
       "id": "5e8b0d98-a3b4-42b5-93d8-ecb748788754",
-      "provider": "SpaceXAI",
+      "provider": "SpaceX",
       "name": "Grok 4.3 (Medium)",
       "version": null,
       "retired": false,
@@ -17567,7 +17567,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_updated_at": "2027-01-01T12:50:11Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -17612,7 +17612,7 @@
     },
     {
       "id": "5ea94a4a-55ac-4ea1-8898-2b3971e94af6",
-      "provider": "SpaceXAI",
+      "provider": "SpaceX",
       "name": "Grok 4",
       "version": null,
       "retired": false,
@@ -17645,7 +17645,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_updated_at": "2027-01-01T12:50:11Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -18197,7 +18197,7 @@
     },
     {
       "id": "64312f37-3701-4243-a4c9-7c07a58cd6b9",
-      "provider": "SpaceXAI",
+      "provider": "SpaceX",
       "name": "Grok 4.20 0309 v2 (Non-reasoning)",
       "version": null,
       "retired": false,
@@ -18230,7 +18230,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_updated_at": "2027-01-01T12:50:11Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -20966,7 +20966,7 @@
     },
     {
       "id": "794f69b5-cede-482b-b1cc-d769478497cd",
-      "provider": "SpaceXAI",
+      "provider": "SpaceX",
       "name": "Grok 4.5 (High)",
       "version": null,
       "retired": false,
@@ -20999,7 +20999,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_updated_at": "2027-01-01T12:50:11Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -21234,6 +21234,45 @@
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
       "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_kind": "official",
+      "data_origin": "aa_free_api"
+    },
+    {
+      "id": "7b62153e-a8ed-46cc-b630-e48f8ea6cc67",
+      "provider": "SpaceX",
+      "name": "Grok 5 (High)",
+      "version": null,
+      "retired": false,
+      "indices": {
+        "intelligence": 60.0,
+        "coding": null,
+        "agentic": null,
+        "finance_accounting": 64.0,
+        "strategy_ops": 66.0,
+        "legal": 62.0,
+        "healthcare_medical": null,
+        "engineering": 62.0,
+        "economics": 62.0
+      },
+      "intelligence_cost_per_task_usd": 2.98,
+      "intelligence_cost_model_id": "7b62153e-a8ed-46cc-b630-e48f8ea6cc67",
+      "intelligence_cost_model_name": "Grok 5 (High)",
+      "intelligence_cost_model_version": null,
+      "intelligence_cost_reasoning": "unknown",
+      "intelligence_cost_benchmark_version": "5.1",
+      "api_pricing": {
+        "input_per_million_usd": 2.0,
+        "output_per_million_usd": 6.0,
+        "cache_read_per_million_usd": null,
+        "cache_write_per_million_usd": null
+      },
+      "performance": {
+        "output_tokens_per_second": null,
+        "time_to_first_token_ms": null
+      },
+      "benchmarks": [],
+      "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
+      "source_updated_at": "2027-01-01T12:50:11Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -24008,7 +24047,7 @@
     },
     {
       "id": "90c2a9cf-ad7e-4332-9be2-2fd1309833e2",
-      "provider": "SpaceXAI",
+      "provider": "SpaceX",
       "name": "Grok 4.3 (Non-reasoning)",
       "version": null,
       "retired": false,
@@ -24041,7 +24080,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_updated_at": "2027-01-01T12:50:11Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -24476,7 +24515,7 @@
     },
     {
       "id": "948892b5-db03-4118-a4a8-ccd51ed871ea",
-      "provider": "SpaceXAI",
+      "provider": "SpaceX",
       "name": "Grok 4.3 (High)",
       "version": null,
       "retired": false,
@@ -24509,7 +24548,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_updated_at": "2027-01-01T12:50:11Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -25568,7 +25607,7 @@
     },
     {
       "id": "a04f5b78-f397-4fd8-a2b1-00dcab50324c",
-      "provider": "SpaceXAI",
+      "provider": "SpaceX",
       "name": "Grok Beta",
       "version": null,
       "retired": false,
@@ -25601,13 +25640,13 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_updated_at": "2027-01-01T12:50:11Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
     {
       "id": "a06bd3fc-86db-4a8e-ae6d-7459444d08c9",
-      "provider": "SpaceXAI",
+      "provider": "SpaceX",
       "name": "Grok Code Fast 1",
       "version": null,
       "retired": false,
@@ -25640,7 +25679,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_updated_at": "2027-01-01T12:50:11Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -26545,6 +26584,45 @@
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
       "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_kind": "official",
+      "data_origin": "aa_free_api"
+    },
+    {
+      "id": "a765ad9c-d5ad-401a-bfeb-23164f5e9d86",
+      "provider": "SpaceX",
+      "name": "Grok 5 (Medium)",
+      "version": null,
+      "retired": false,
+      "indices": {
+        "intelligence": 57.0,
+        "coding": null,
+        "agentic": null,
+        "finance_accounting": 62.0,
+        "strategy_ops": 64.0,
+        "legal": 59.0,
+        "healthcare_medical": null,
+        "engineering": 59.0,
+        "economics": 60.0
+      },
+      "intelligence_cost_per_task_usd": 1.76,
+      "intelligence_cost_model_id": "a765ad9c-d5ad-401a-bfeb-23164f5e9d86",
+      "intelligence_cost_model_name": "Grok 5 (Medium)",
+      "intelligence_cost_model_version": null,
+      "intelligence_cost_reasoning": "unknown",
+      "intelligence_cost_benchmark_version": "5.1",
+      "api_pricing": {
+        "input_per_million_usd": 2.0,
+        "output_per_million_usd": 6.0,
+        "cache_read_per_million_usd": null,
+        "cache_write_per_million_usd": null
+      },
+      "performance": {
+        "output_tokens_per_second": null,
+        "time_to_first_token_ms": null
+      },
+      "benchmarks": [],
+      "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
+      "source_updated_at": "2027-01-01T12:50:11Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -29591,6 +29669,45 @@
       "data_origin": "aa_free_api"
     },
     {
+      "id": "bdf5e5d1-4b0b-4324-b7af-b72549b1fd27",
+      "provider": "SpaceX",
+      "name": "Grok 5 (Max)",
+      "version": null,
+      "retired": false,
+      "indices": {
+        "intelligence": 60.0,
+        "coding": null,
+        "agentic": null,
+        "finance_accounting": 63.0,
+        "strategy_ops": 66.0,
+        "legal": 61.0,
+        "healthcare_medical": 61.0,
+        "engineering": 62.0,
+        "economics": 62.0
+      },
+      "intelligence_cost_per_task_usd": 6.97,
+      "intelligence_cost_model_id": "bdf5e5d1-4b0b-4324-b7af-b72549b1fd27",
+      "intelligence_cost_model_name": "Grok 5 (Max)",
+      "intelligence_cost_model_version": null,
+      "intelligence_cost_reasoning": "unknown",
+      "intelligence_cost_benchmark_version": "5.1",
+      "api_pricing": {
+        "input_per_million_usd": 2.0,
+        "output_per_million_usd": 6.0,
+        "cache_read_per_million_usd": null,
+        "cache_write_per_million_usd": null
+      },
+      "performance": {
+        "output_tokens_per_second": null,
+        "time_to_first_token_ms": null
+      },
+      "benchmarks": [],
+      "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
+      "source_updated_at": "2027-01-01T12:50:11Z",
+      "source_kind": "official",
+      "data_origin": "aa_free_api"
+    },
+    {
       "id": "be185709-ddb4-4268-9597-856464359b25",
       "provider": "Xiaomi",
       "name": "MiMo-V2-Flash (Reasoning)",
@@ -29748,7 +29865,7 @@
     },
     {
       "id": "c07e65e6-32fc-451e-938d-7477a1c3ffcc",
-      "provider": "SpaceXAI",
+      "provider": "SpaceX",
       "name": "Grok 4.6 (Low)",
       "version": null,
       "retired": false,
@@ -29781,7 +29898,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_updated_at": "2027-01-01T12:50:11Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -29821,6 +29938,45 @@
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
       "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_kind": "official",
+      "data_origin": "aa_free_api"
+    },
+    {
+      "id": "c13a93ac-6049-4e35-88bb-82eab56800c3",
+      "provider": "SpaceX",
+      "name": "Grok 5 (Low)",
+      "version": null,
+      "retired": false,
+      "indices": {
+        "intelligence": 48.0,
+        "coding": null,
+        "agentic": null,
+        "finance_accounting": 55.0,
+        "strategy_ops": 59.0,
+        "legal": 53.0,
+        "healthcare_medical": null,
+        "engineering": 50.0,
+        "economics": 52.0
+      },
+      "intelligence_cost_per_task_usd": 0.47,
+      "intelligence_cost_model_id": "c13a93ac-6049-4e35-88bb-82eab56800c3",
+      "intelligence_cost_model_name": "Grok 5 (Low)",
+      "intelligence_cost_model_version": null,
+      "intelligence_cost_reasoning": "unknown",
+      "intelligence_cost_benchmark_version": "5.1",
+      "api_pricing": {
+        "input_per_million_usd": 2.0,
+        "output_per_million_usd": 6.0,
+        "cache_read_per_million_usd": null,
+        "cache_write_per_million_usd": null
+      },
+      "performance": {
+        "output_tokens_per_second": null,
+        "time_to_first_token_ms": null
+      },
+      "benchmarks": [],
+      "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
+      "source_updated_at": "2027-01-01T12:50:11Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -30372,7 +30528,7 @@
     },
     {
       "id": "c72cb85a-18a4-4235-b455-77dff2f16c50",
-      "provider": "SpaceXAI",
+      "provider": "SpaceX",
       "name": "Grok 4.20 0309 v2 (Reasoning)",
       "version": null,
       "retired": false,
@@ -30405,7 +30561,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_updated_at": "2027-01-01T12:50:11Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -30762,7 +30918,7 @@
     },
     {
       "id": "c8adc5cf-fd5a-407b-af51-dc3bede3e49c",
-      "provider": "SpaceXAI",
+      "provider": "SpaceX",
       "name": "Grok 4.6 (High)",
       "version": null,
       "retired": false,
@@ -30795,7 +30951,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_updated_at": "2027-01-01T12:50:11Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -32517,7 +32673,7 @@
     },
     {
       "id": "d6f43d0a-e8c4-447c-9ff7-5cf0a9d59aa3",
-      "provider": "SpaceXAI",
+      "provider": "SpaceX",
       "name": "Grok 4.6 (Xhigh)",
       "version": null,
       "retired": false,
@@ -32550,7 +32706,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_updated_at": "2027-01-01T12:50:11Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -35286,7 +35442,7 @@
     },
     {
       "id": "ec3b22e6-48ac-416a-b4ae-55565a4f3046",
-      "provider": "SpaceXAI",
+      "provider": "SpaceX",
       "name": "Grok 3 Reasoning Beta",
       "version": null,
       "retired": false,
@@ -35319,7 +35475,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_updated_at": "2027-01-01T12:50:11Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -36652,7 +36808,7 @@
     {
       "id": "f9c14b37-4c59-403e-8eb8-c5574b191cbc",
       "provider": "China Telecom AI",
-      "name": "Xing4.1-flash",
+      "name": "Xing4.1-Flash",
       "version": null,
       "retired": false,
       "indices": {
@@ -36668,7 +36824,7 @@
       },
       "intelligence_cost_per_task_usd": null,
       "intelligence_cost_model_id": "f9c14b37-4c59-403e-8eb8-c5574b191cbc",
-      "intelligence_cost_model_name": "Xing4.1-flash",
+      "intelligence_cost_model_name": "Xing4.1-Flash",
       "intelligence_cost_model_version": null,
       "intelligence_cost_reasoning": "unknown",
       "intelligence_cost_benchmark_version": "5.1",
@@ -36684,7 +36840,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-31T12:20:31Z",
+      "source_updated_at": "2027-01-01T12:50:11Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -37119,7 +37275,7 @@
     },
     {
       "id": "fe2c2289-d261-4433-8681-46448372c1f6",
-      "provider": "SpaceXAI",
+      "provider": "SpaceX",
       "name": "Grok 4.3 (Low)",
       "version": null,
       "retired": false,
@@ -37152,7 +37308,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_updated_at": "2027-01-01T12:50:11Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },
@@ -37392,7 +37548,7 @@
     },
     {
       "id": "ff9bc5e5-a02f-4270-983e-4b3f834f3363",
-      "provider": "SpaceXAI",
+      "provider": "SpaceX",
       "name": "Grok 3 mini Reasoning (High)",
       "version": null,
       "retired": false,
@@ -37425,7 +37581,7 @@
       },
       "benchmarks": [],
       "source_url": "https://artificialanalysis.ai/data-api/docs/reference",
-      "source_updated_at": "2026-12-19T10:03:05Z",
+      "source_updated_at": "2027-01-01T12:50:11Z",
       "source_kind": "official",
       "data_origin": "aa_free_api"
     },

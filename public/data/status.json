@@ -1,20 +1,20 @@
 {
   "aa": {
-    "checked_at": "2027-01-01T12:50:11Z",
+    "checked_at": "2027-01-02T11:30:20Z",
     "configured": true,
     "data_updated_at": "2027-01-01T12:50:11Z",
     "endpoint": "https://artificialanalysis.ai/api/v2/language/models/free",
     "http_status": null,
     "last_error": null,
-    "last_successful_snapshot_at": "2027-01-01T12:50:11Z",
-    "message": "Artificial Analysis 免費 API 資料已成功更新。",
+    "last_successful_snapshot_at": "2027-01-02T11:30:20Z",
+    "message": "每日 API 檢查成功；資料內容與快照相同。",
     "methodology_warning": "Artificial Analysis API 指數版本為 5.1；方法目錄為 v4.3.2。請人工核對方法版本與指標映射；更新器不會自動改動方法目錄。",
     "models_count": 841,
     "stale_days": 0,
     "status": "ready"
   },
   "source_health": {
-    "checked_at": "2027-01-01T12:50:25Z",
+    "checked_at": "2027-01-02T11:30:32Z",
     "status": "warning",
     "summary": "有 46 個內容更新待核對；1 個來源目前無法自動讀取。",
     "unavailable": [
@@ -71,7 +71,7 @@
       },
       {
         "label": "Artificial Analysis public comparison: GPT-6 Luna (High)",
-        "message": "官方頁面內容已變更（cf20b66f30e6 → 84a1fd2d5a95）；方案資料未自動覆寫，待來源核對。",
+        "message": "官方頁面內容已變更（cf20b66f30e6 → dd7fda7d3702）；方案資料未自動覆寫，待來源核對。",
         "source_id": "aa-public-gpt-6-luna-high-comparison",
         "url": "https://artificialanalysis.ai/models/comparisons/gemini-4-argon-vs-gpt-6-luna-high"
       },
@@ -83,7 +83,7 @@
       },
       {
         "label": "ChatGPT Go plan",
-        "message": "官方頁面內容已變更（06f0e87ce00b → 2c82e09412b2）；方案資料未自動覆寫，待來源核對。",
+        "message": "官方頁面內容已變更（06f0e87ce00b → c5497a4e2290）；方案資料未自動覆寫，待來源核對。",
         "source_id": "openai-go",
         "url": "https://help.openai.com/en/articles/11989085-what-is-chatgpt-go"
       },
@@ -95,7 +95,7 @@
       },
       {
         "label": "ChatGPT Work and Codex",
-        "message": "官方頁面內容已變更（6f625219cccc → 90de70707cc1）；方案資料未自動覆寫，待來源核對。",
+        "message": "官方頁面內容已變更（6f625219cccc → 7c6a233e8fb6）；方案資料未自動覆寫，待來源核對。",
         "source_id": "openai-work",
         "url": "https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex"
       },
@@ -107,7 +107,7 @@
       },
       {
         "label": "ChatGPT agent mode availability and limits",
-        "message": "官方頁面內容已變更（4849d29ba376 → 90de70707cc1）；方案資料未自動覆寫，待來源核對。",
+        "message": "官方頁面內容已變更（4849d29ba376 → 7c6a233e8fb6）；方案資料未自動覆寫，待來源核對。",
         "source_id": "openai-agent-mode",
         "url": "https://help.openai.com/en/articles/11752874-chatgpt-agent"
       },
@@ -125,7 +125,7 @@
       },
       {
         "label": "Claude Cowork transition and rollout",
-        "message": "官方頁面內容已變更（81d99d90b6a9 → 4f53ecb172c0）；方案資料未自動覆寫，待來源核對。",
+        "message": "官方頁面內容已變更（81d99d90b6a9 → 7e857536283d）；方案資料未自動覆寫，待來源核對。",
         "source_id": "anthropic-cowork",
         "url": "https://claude.com/blog/cowork-is-now-claude"
       },
@@ -143,19 +143,19 @@
       },
       {
         "label": "Codex usage with GPT-6 Astra and GPT-6 models",
-        "message": "官方頁面內容已變更（532292c65879 → 10c3e766ed62）；方案資料未自動覆寫，待來源核對。",
+        "message": "官方頁面內容已變更（532292c65879 → 1f98100ed083）；方案資料未自動覆寫，待來源核對。",
         "source_id": "openai-codex-usage",
         "url": "https://help.openai.com/en/articles/20001516-managing-usage-with-gpt-6-astra-in-work-and-codex"
       },
       {
         "label": "Deep research in ChatGPT",
-        "message": "官方頁面內容已變更（c022726fa30c → 5784805a80f7）；方案資料未自動覆寫，待來源核對。",
+        "message": "官方頁面內容已變更（c022726fa30c → 175b1e618ddb）；方案資料未自動覆寫，待來源核對。",
         "source_id": "openai-deep-research",
         "url": "https://help.openai.com/en/articles/10500283-deep-research-in-chatgpt"
       },
       {
         "label": "Flexible usage credits for ChatGPT personal plans",
-        "message": "官方頁面內容已變更（9c7c7f1f4ebf → c7f7fa256158）；方案資料未自動覆寫，待來源核對。",
+        "message": "官方頁面內容已變更（9c7c7f1f4ebf → eed6a1d437a5）；方案資料未自動覆寫，待來源核對。",
         "source_id": "openai-flexible-usage",
         "url": "https://help.openai.com/en/articles/12642688"
       },
@@ -275,19 +275,19 @@
       },
       {
         "label": "Models in ChatGPT",
-        "message": "官方頁面內容已變更（4811345c4ed0 → 0f22d624ab14）；方案資料未自動覆寫，待來源核對。",
+        "message": "官方頁面內容已變更（4811345c4ed0 → 648801f45193）；方案資料未自動覆寫，待來源核對。",
         "source_id": "openai-models",
         "url": "https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt"
       },
       {
         "label": "Use Research on Claude",
-        "message": "官方頁面內容已變更（baf36722033d → 22a51070d238）；方案資料未自動覆寫，待來源核對。",
+        "message": "官方頁面內容已變更（baf36722033d → 021ed1ed2390）；方案資料未自動覆寫，待來源核對。",
         "source_id": "anthropic-research",
         "url": "https://support.claude.com/en/articles/11088861-use-research-on-claude"
       },
       {
         "label": "Using Codex with a ChatGPT plan",
-        "message": "官方頁面內容已變更（b7b415a90cd3 → 44dc6198b54a）；方案資料未自動覆寫，待來源核對。",
+        "message": "官方頁面內容已變更（b7b415a90cd3 → 086aa6a75ce7）；方案資料未自動覆寫，待來源核對。",
         "source_id": "openai-codex",
         "url": "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan"
       },
